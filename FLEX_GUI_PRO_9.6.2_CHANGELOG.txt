@@ -1,0 +1,33 @@
+================================================================================
+FLEX GUI PRO FOR AFTER EFFECTS - WHAT'S NEW
+Version 9.6.2  -  December 2026
+================================================================================
+
+Native C++ Adobe Color Picker (auto-installing for macOS & Windows) and upgraded
+Hybrid Hinglish captions for AutoCaptions.
+
+BEFORE YOU START
+- Windows: quit After Effects completely before you install.
+- Install over your current version with your usual ZXP installer, then restart
+  After Effects once.
+- Your settings, theme and presets are kept.
+
+NEW: NATIVE C++ ADOBE COLOR PICKER
+- Solid Layer and all Flex GUI Pro color swatches now use After Effects' own
+  built-in dark Adobe Color Picker (native C++ AEGP plugin, universal macOS +
+  Windows x64), bundled directly inside Flex GUI Pro.
+- Automatically installs FlexColorPicker into After Effects' MediaCore/Flex
+  Plugins folder on first click (with a one-time UAC/admin prompt if needed)
+  and prompts to restart After Effects once.
+- Before restarting After Effects, Windows uses the dark in-panel picker
+  (no light Win32 dialog) and macOS uses the dark NSColorPanel picker.
+
+IMPROVED: HYBRID HINGLISH CAPTIONS (AUTOCAPTIONS)
+- Selecting Hinglish (or Hindi with Roman Script on) now sends Hinglish mode
+  explicitly to Gemini 3.5 Transcribe so English terms stay clean English
+  (transition, effects, plugin, SFX, DM, subscription, etc.) and Hindi words use
+  natural conversational Roman spelling while keeping exact word timestamps.
+- Fixed offline Devanagari-to-Roman bugs: precomposed nukta letters (ज़/ड़/फ़),
+  phantom trailing "a" before Hindi full-stops (।), and stray "।" marks.
+- Bumped Hinglish cache version so older broken Hinglish transcripts are
+  refreshed cleanly.
