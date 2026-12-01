@@ -1,0 +1,52 @@
+================================================================================
+FLEX GUI PRO FOR AFTER EFFECTS - WHAT'S NEW
+Version 9.6.1  -  December 2026
+================================================================================
+
+AutoCaptions now matches Flex ULTIMATE's clean layout and Editor mode, with
+working plain subtitle creation and one-click SRT import. No more nested
+sub-tabs to dig through just to import or edit normal captions.
+
+BEFORE YOU START
+- Windows: quit After Effects completely before you install.
+- Install over your current version with your usual ZXP installer, then restart
+  After Effects once.
+- Your settings, theme and presets are kept.
+
+NEW: PLAIN SUBTITLES & ONE-CLICK SRT IMPORT (AUTOCAPTIONS)
+- LOOK > Subtitles now creates clean, normal editable text layers in your comp
+  — crisp white text with a subtle black outline and soft shadow, no glow or
+  word-by-word animation — ready to style in After Effects' Character panel.
+- Pick Size (Small, Medium, Large) and Position (Top, Middle, Low) right under
+  Subtitles before generating or importing.
+- "Already have captions? IMPORT SRT" opens a file picker, reads UTF-8 SRT
+  files cleanly (no blank trailing layer), loads every line into Editor, and
+  places clean plain subtitles directly in your active comp.
+- Once a transcript or SRT is ready, the bottom bar switches to a quick
+  reload button beside a primary IMPORT SUBTITLES / IMPORT CAPTIONS button so
+  you can switch looks and re-import in one click without re-transcribing.
+
+NEW: FLEX ULTIMATE EDITOR MODE (AUTOCAPTIONS > EDITOR)
+- Replaced the old multi-tab Editor with Flex ULTIMATE's clean two-card layout
+  — no lock screen and no nested STYLE / TEXT / MOTION sub-tabs.
+- ON THE TIMELINE: select caption, subtitle or text layers in your comp (or
+  click SHOW ALL CAPTIONS) to see every sentence in order. Click any timecode
+  to jump the playhead there; edits auto-save straight back into your layers
+  (works with Hook/Caption templates, plain subtitles, normal text layers and
+  Real Estate text-layer captions).
+- SUBTITLE FILE: adjust Words / Line, load your last transcription or import
+  an SRT file, click timecodes to jump the playhead, edit, merge or delete
+  lines, save back to .SRT, and press IMPORT TO COMP to place clean plain
+  subtitle layers.
+
+FIXED
+- AutoCaptions > Subtitles no longer falls back to Neon Glow animated word
+  captions or gets hijacked by older template settings.
+- Importing an .srt file no longer leaves a blank extra "SRT" text layer or
+  breaks on UTF-8 files.
+- Switching tabs inside AutoCaptions always starts cleanly at the top with no
+  stray empty preview box or horizontal scroll on narrow panels.
+
+UNCHANGED
+- All 21 Real Estate animated looks, Captions, Hooks, Assets, Grid Transition,
+  Local mode FIX IT, and your saved settings.
