@@ -1,0 +1,39 @@
+================================================================================
+FLEX ULTIMATE FOR PREMIERE PRO - WHAT'S NEW
+Version 3.1.1  -  December 2026
+================================================================================
+
+Fixes Auto Clipper crashing when Hinglish (Roman) is selected, upgrades Hybrid
+Hinglish captions across both Local Whisper and Flex AI Cloud, and fixes
+Filipino (Tagalog) local transcription.
+
+BEFORE YOU START
+- Windows: quit Premiere Pro completely before you install.
+- Install over your current version with your usual ZXP installer, then restart
+  Premiere Pro once.
+- Your settings, theme, presets and downloaded templates are kept.
+
+FIXED: AUTO CLIPPER HINGLISH SUPPORT
+- Fixed "Error during transcription: Unsupported language: hinglish" when
+  running Auto Clipper (Local or Cloud) with Hinglish (Roman) or Hindi + Roman
+  Script selected in AutoCaptions.
+- Auto Clipper now transcribes cleanly in Hybrid Hinglish (Roman Hindi with
+  everyday English words kept in natural English) and generates Roman Hinglish
+  Shorts titles and captions.
+- Roman Hinglish and Devanagari Hindi now use separate Auto Clipper transcript
+  cache keys so switching script styles never reuses an older cache.
+- Fixed Filipino (Tagalog) language selection failing on local Whisper.
+
+IMPROVED: HYBRID HINGLISH CAPTIONS (LOCAL & CLOUD)
+- Upgraded Hybrid Hinglish across AutoCaptions, Auto Clipper, Timeline
+  Transcript, FX Rigs and Agents.
+- Flex AI Cloud (Gemini 3.5 Transcribe) now sends dedicated Hinglish mode and
+  your custom vocabulary so Hindi speech stays in clean Roman Hinglish while
+  English words stay in real English spelling.
+- Local Whisper Roman transliteration now properly handles nukta letters,
+  Hindi punctuation, natural spoken spellings and 350+ everyday creator and
+  editing terms (transitions, effects, plugin, Premiere Pro, keyframes, etc.).
+
+UNCHANGED
+- Everything else: AutoCaptions Looks, Auto Clipper workflow, Graph Editor,
+  Assets, Smart Sync, Audio Studio, themes and your saved settings.
