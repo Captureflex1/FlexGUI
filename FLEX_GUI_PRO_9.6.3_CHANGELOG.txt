@@ -1,0 +1,40 @@
+================================================================================
+FLEX GUI PRO FOR AFTER EFFECTS - WHAT'S NEW
+Version 9.6.3  -  December 2026
+================================================================================
+
+Full Text tab IN / OUT / IN-OUT stability & preview upgrade, plus Assets tab
+Download All & fast CDN reliability.
+
+BEFORE YOU START
+- Windows: quit After Effects completely before you install.
+- Install over your current version with your usual ZXP installer, then restart
+  After Effects once.
+- Your settings, theme and presets are kept.
+
+FIXED & IMPROVED: TEXT TAB (IN / OUT / IN-OUT)
+- Fixed the crash when clicking OUT or IN/OUT (or adjusting Duration / Reset)
+  on SAAS text animations (Blur In, Streak Wipe, Slide Blur Out, Typewriter,
+  Fade Up, Cinematic Tracking, Scale Pop, Glow Pop, Bounce Down, Glow Reveal).
+- Fixed SAAS OUT & IN/OUT keyframe/expression behavior across Slide Blur Out
+  (now defaults to OUT and exits cleanly), Typewriter (deletes characters on
+  OUT), Bounce Down (respects Chars/Words/Lines and reverses on OUT), Cinematic
+  Tracking (no duplicate drift animators on IN/OUT), Glow Pop (reverses bloom
+  on OUT), and Glow Reveal (clamped cleanly inside the layer's out point).
+- Fixed STAGGER (54 presets) expression copying on OUT & IN/OUT so expressions
+  are never double-wrapped, and hid non-applicable Direction buttons on loop
+  presets (Wave Characters, Glowing Trailing Text, Stagger loops).
+- Upgraded live canvas previews to respond immediately to IN, OUT, and seamless
+  2-phase IN/OUT switching across the two-pane Text tab.
+
+NEW & FIXED: ASSETS TAB DOWNLOAD ALL + CDN FALLBACK
+- Added the Download / Download All bar above the Assets grid so you can fetch
+  an entire pack, active subgroup, or all remaining templates in one click,
+  with Cancel/Resume support and instant live card unlocking (no AE restart).
+- Added fast CDN primary manifest loading with automatic GitHub fallback and
+  local disk caching so Assets no longer stalls or times out on ISPs that block
+  raw.githubusercontent.com.
+
+ALSO INCLUDED
+- Hardened AutoCaptions Hinglish / Filipino language handling and reduced
+  unnecessary background license checks for non-AI keys.
