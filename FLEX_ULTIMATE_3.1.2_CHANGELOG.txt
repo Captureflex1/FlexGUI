@@ -1,0 +1,86 @@
+================================================================================
+FLEX ULTIMATE FOR PREMIERE PRO - WHAT'S NEW
+Version 3.1.2  -  December 2026
+================================================================================
+
+Lightweight Winter Theme, Split Screen, upgraded Audio Studio + Free 3,523-Sound
+AI SFX Pack, major AutoCaptions & Caption Stack fixes/streaming, and a full
+Premiere Pro MCP overhaul with Video Reference support.
+
+BEFORE YOU START
+- Windows: quit Premiere Pro completely before you install.
+- Install over your current version with your usual ZXP installer, then restart
+  Premiere Pro once.
+- Your settings, theme, presets and downloaded templates are kept.
+
+NEW: LIGHTWEIGHT WINTER THEME (DARK & FROST-WHITE)
+- Seasonal Winter Theme (Dec 1 - Mar 20) featuring monochrome obsidian dark and
+  pure frost-white palettes, snowdrifts, corner frost crystals, and lightweight
+  CSS snowfall.
+- Enabled as the seasonal default for fresh installs and Accent Color users
+  without overriding existing character themes; switch back anytime in Flex
+  Settings.
+- Automatically pauses snowfall when idle, hidden, or in Optimised Mode.
+
+NEW: SPLIT SCREEN TOOL (FX & ADV RIGS)
+- 16 visual layout presets with interactive drag-and-drop slot swap, border
+  width/roundness/color controls, per-clip reframe (X/Y/Scale/Rotation/Center),
+  Rebuild, Reset, and Save/Load custom layouts using native Premiere Motion &
+  Crop controls.
+
+UPGRADED: AUDIO STUDIO & ASSETS SFX + FLEX AI SFX PACK
+- Added 9 Space presets to Audio Studio (39 built-in presets total), real-time
+  Web Audio XY Pad auditioning, quick Pitch/Volume/Reverse bar, compact
+  responsive layout with a fixed non-movable Pause Preview button, WAV export,
+  and one-click FX-to-Studio handoff from Assets > SFX.
+- Added the built-in Flex AI SFX Pack downloader inside Assets > SFX (3,523
+  sounds / 7,044 lossless WAV takes across 14 packs, shared with After Effects)
+  and upgraded Assets manifest CDN fallback reliability.
+
+UPGRADED & FIXED: AUTOCAPTIONS & CAPTION STACK (LOCAL & CLOUD)
+- Adaptive >1 Min Chunked Local Transcription: clips longer than 1 minute now
+  transcribe, process, and stream live onto your timeline chunk by chunk while
+  continuing, reusing the loaded model with pause-snapped boundaries.
+- Fixed Caption Stack / V6 Single-Word Stop & t=0 Clipping: fixed the bug where
+  only the first word landed on V6 and the remaining words failed to generate on
+  some Premiere builds, fixed 0.00s negative start-time clipping, and locked
+  frame-accurate 23.976 / 29.97 / 59.94 fps timing.
+- Reuse Existing Empty Video Tracks: captions now reuse unlocked empty video
+  tracks instead of always adding new tracks, creating extra tracks only when
+  needed.
+- Pure Text Clips by Default: Text clips output now creates clean editable text
+  clips only (no unwanted extra video overlay clip left behind; Video clip mode
+  remains available).
+- Local Whisper & Local STT Fixes: fixed missing opening words, skipped middle
+  captions, 0-word runs on GTX 16xx/10xx CUDA GPUs, zero-duration DTW word
+  timings, and Windows UTF-8 encoding crashes.
+- Cancel Button Fixed Everywhere: cancelling during transcription or "Making
+  captions" placement stops cleanly within seconds without placing late captions
+  afterward, while keeping partial clips removable.
+- Auto-Install Caption Fonts: check and install all 12 bundled caption fonts
+  with one confirmation directly inside the Look card (with restart reminder).
+- Fill Gaps ON by Default & Working Everywhere: fixed Fill Gaps across Real
+  Estate looks, Hook & Captions templates, Plain Subtitles, Caption Stack, and
+  Word Pop; updated defaults to Timeline, Words/Line = 3, Fill Gaps ON, Text
+  clips, with clean 1-9 step numbering.
+- Upgraded Hinglish Recognition: improved everyday English & creator term
+  recognition (software, Premiere Pro, transitions, etc.) in Local & Cloud
+  Hinglish mode.
+- ElevenLabs Scribe & Cloud Credits First: added ElevenLabs Scribe alongside
+  Gemini 3.5 Transcribe in the Cloud engine dropdown, and displayed available
+  Cloud credits first (rate-limited, no background polling) with a direct
+  Add Credits · Pricing Plans link when credits are low.
+
+UPGRADED: PREMIERE PRO MCP OVERHAUL & AI VIDEO REFERENCES
+- Faster Premiere Pro MCP with cached host engine, faster frame snapshots, SVG
+  click fix, and 6 new dedicated Premiere MCP tools: create_graphic (shapes,
+  SVG, text/MOGRT, mattes, adjustment layers), animate (native Bezier & curve
+  baking), inspect_clip, edit_timeline, apply_effect, and batch.
+- Attach or drop reference videos directly in AI Chat (automatic timestamped
+  storyboard) and inspect video storyboards, scene cuts, motion peaks, and audio
+  beats via Flex Agents MCP (references & reference_video tools).
+- Fixed Stable Diffusion 1.5 local model ID alias resolution.
+
+UNCHANGED
+- Everything else: Auto Clipper, Graph Editor, Smart Sync, Silence Tools,
+  Podcast Switch, Nest Saver, Mouse & Macros, and your saved settings.

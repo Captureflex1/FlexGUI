@@ -1,0 +1,76 @@
+================================================================================
+FLEX GUI PRO FOR AFTER EFFECTS - WHAT'S NEW
+Version 9.6.4  -  December 2026
+================================================================================
+
+Lightweight Winter Theme, Split Screen, Audio Studio + Free 3,523-Sound AI SFX
+Pack, major AutoCaptions reliability & streaming upgrades, and AI Video
+Reference support.
+
+BEFORE YOU START
+- Windows: quit After Effects completely before you install.
+- Install over your current version with your usual ZXP installer, then restart
+  After Effects once.
+- Your settings, theme and presets are kept.
+
+NEW: LIGHTWEIGHT WINTER THEME (DARK & FROST-WHITE)
+- Seasonal Winter Theme (Dec 1 - Mar 20) featuring monochrome obsidian dark and
+  pure frost-white palettes, snowdrifts, corner frost crystals, and lightweight
+  CSS snowfall.
+- Enabled as the seasonal default for fresh installs and Accent Color users
+  without overriding existing character themes; switch back anytime in Flex
+  Settings.
+- Automatically pauses snowfall when idle, hidden, or in Optimised Mode.
+
+NEW: SPLIT SCREEN TOOL (FX & ADV RIGS)
+- 16 visual layout presets with interactive drag-and-drop slot swap, border
+  width/roundness/color controls, per-clip reframe (X/Y/Scale/Rotation/Center),
+  Rebuild, Reset, and Save/Load custom layouts.
+- Builds clean vector rounded-rectangle Shape Layer Alpha Track Mattes in After
+  Effects while remembering original transforms for one-click Reset.
+
+NEW: AUDIO STUDIO + ASSETS SFX & FLEX AI SFX PACK
+- Audio Studio is now built into Flex GUI Pro with 39 presets (including 9 Space
+  presets: Dry Studio, Hallway, Auditorium, Church, Garage, Tunnel, From
+  Outside, Far Away, Phone Call), real-time Web Audio XY Pad auditioning, quick
+  Pitch/Volume/Reverse bar, fixed Pause Preview button, and WAV export.
+- Added the Assets > SFX tab with one-click FX handoff straight into Audio
+  Studio and a built-in downloader for the Flex AI SFX Pack (3,523 sounds /
+  7,044 lossless WAV takes across 14 packs, shared with Premiere Pro).
+
+UPGRADED & FIXED: AUTOCAPTIONS (LOCAL & CLOUD)
+- Adaptive >1 Min Chunked Local Transcription: clips longer than 1 minute now
+  transcribe, process, and stream live onto your comp chunk by chunk while
+  continuing, reusing the loaded model with pause-snapped boundaries.
+- Local Whisper & Local STT Fixes: fixed missing opening words, skipped middle
+  captions, 0-word runs on GTX 16xx/10xx CUDA GPUs, zero-duration DTW word
+  timings, and Windows UTF-8 encoding crashes.
+- Pure Text Layers by Default: Text layers output now creates clean editable
+  text layers only (no unwanted extra video plate clip left behind), and early
+  words starting at 0.00s no longer clip.
+- Cancel Button Fixed Everywhere: cancelling during transcription or "Making
+  captions" placement stops cleanly within seconds without placing stray
+  captions afterward, while keeping partial layers removable.
+- Auto-Install Caption Fonts: check and install all 12 bundled caption fonts
+  with one confirmation directly inside the Look card (with restart reminder).
+- Fill Gaps ON by Default & Working Everywhere: fixed Fill Gaps across Real
+  Estate looks, Hook & Captions templates, Plain Subtitles, and Caption Stack;
+  updated defaults to Whole comp, Words/Line = 3, Fill Gaps ON, Text layers,
+  with clean 1-9 step numbering.
+- Upgraded Hinglish Recognition: improved everyday English & creator term
+  recognition (software, After Effects, transitions, etc.) in Local & Cloud
+  Hinglish mode.
+- ElevenLabs Scribe & Cloud Credits First: added ElevenLabs Scribe alongside
+  Gemini 3.5 Transcribe in the Cloud engine dropdown, and displayed available
+  Cloud credits first (rate-limited, no background polling) with a direct
+  Add Credits · Pricing Plans link when credits are low.
+
+NEW: AI CHAT & AGENTS VIDEO REFERENCE SUPPORT
+- Attach or drop reference videos directly in AI Chat (automatic timestamped
+  storyboard) and inspect video storyboards, scene cuts, motion peaks, and audio
+  beats via Flex Agents MCP (references & reference_video tools).
+- Fixed Stable Diffusion 1.5 local model ID alias resolution.
+
+UNCHANGED
+- Everything else: Graph Editor, Motion Showcase, Text tab, Assets presets,
+  Map Rigs, Comp Saver, Mouse & Macros, and your saved settings.
