@@ -1,7 +1,7 @@
 {
-  "version": "3.1.2",
-  "message": "UPDATE v3.1.2 AVAILABLE",
-  "link": "https://flex-downloads.captureflex-in.workers.dev/flex-ultimate/3.1.2/FlexUltimate.zxp",
+  "version": "3.1.3",
+  "message": "UPDATE v3.1.3 AVAILABLE",
+  "link": "https://flex-downloads.captureflex-in.workers.dev/flex-ultimate/3.1.3/FlexUltimate.zxp",
   "force_update": false,
-  "cdn_link": "https://flex-downloads.captureflex-in.workers.dev/flex-ultimate/3.1.2/FlexUltimate.zxp"
+  "cdn_link": "https://flex-downloads.captureflex-in.workers.dev/flex-ultimate/3.1.3/FlexUltimate.zxp"
 }

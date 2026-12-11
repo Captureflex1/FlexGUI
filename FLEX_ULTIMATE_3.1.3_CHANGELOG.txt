@@ -1,0 +1,37 @@
+================================================================================
+FLEX ULTIMATE FOR PREMIERE PRO - WHAT'S NEW
+Version 3.1.3  -  December 2026
+================================================================================
+
+Flex Cloud Vault (5 GB · VIP Only) for Premiere Pro .kys Shortcuts & Settings,
+Nano Banana 3 Editable Layers inside Flex AI Chat, and SVG icon reliability
+fixes.
+
+BEFORE YOU START
+- Windows: quit Premiere Pro completely before you install.
+- Install over your current version with your usual ZXP installer, then restart
+  Premiere Pro once.
+- Your settings, theme, presets and downloaded templates are kept.
+
+NEW: FLEX CLOUD VAULT (5 GB · VIP ONLY) — UPLOAD PREMIERE SETTINGS TO CLOUD
+- Available directly in Flex Settings ("Helps if you lost data or resets pc")
+  for Starter · VIP ($2/mo) and Pro · VIP++ ($10/mo) members.
+- Backs up your Premiere Pro keyboard shortcuts (.kys), Premiere preferences,
+  custom layouts, effect presets, FlexSettings.json, and Flex panel settings to
+  your personal 5 GB Flex Cloud Vault (up to 1 GB per upload request), with
+  one-click restore after any reset or PC move.
+
+NEW: NANO BANANA 3 STUDIO (EDITABLE LAYERS IN FLEX AI)
+- Generate images directly as individual editable RGBA layers inside Flex AI
+  Chat with a responsive content-aware Studio UI (Auto, 9:16, 16:9, 1:1, 4:3
+  aspect ratios; 3-6 editable layers; Layers/Flat toggle).
+- Clear 402 Insufficient Credits notice card with direct link to add credits.
+
+FIXED
+- Fixed SVG icon HTML5 Canvas parsing errors in the Icons tab.
+- General Flex AI Chat, Agents, and SS-to-PR polish.
+
+UNCHANGED
+- Everything else: Winter Theme, Split Screen, Audio Studio, AutoCaptions &
+  Caption Stack, Premiere Pro MCP, Auto Clipper, Graph Editor, Smart Sync,
+  Silence Tools, Podcast Switch, Nest Saver, and your saved settings.

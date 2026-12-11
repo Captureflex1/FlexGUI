@@ -1,0 +1,59 @@
+================================================================================
+FLEX GUI PRO FOR AFTER EFFECTS - WHAT'S NEW
+Version 9.6.5  -  December 2026
+================================================================================
+
+Flex Cloud Vault (5 GB · VIP Only) for AE Settings & Comp Saver, Comp Saver
+"Upload Selected to Cloud", major .flexpack Offline Media fixes, and Nano
+Banana 3 Editable Layers inside Flex AI Chat.
+
+BEFORE YOU START
+- Windows: quit After Effects completely before you install.
+- Install over your current version with your usual ZXP installer, then restart
+  After Effects once.
+- Your settings, theme and presets are kept.
+
+NEW: FLEX CLOUD VAULT (5 GB · VIP ONLY) — UPLOAD AE SETTINGS TO CLOUD
+- Available directly in Flex Settings ("Helps if you lost data or resets pc")
+  for Starter · VIP ($2/mo) and Pro · VIP++ ($10/mo) members.
+- Backs up your After Effects keyboard shortcuts (aeks), AE preferences,
+  ModifiedWorkspaces, FlexSettings.json, and Flex panel settings to your
+  personal 5 GB Flex Cloud Vault (up to 1 GB per upload request), with one-click
+  restore after any reset or PC move.
+
+NEW: COMP SAVER — UPLOAD SELECTED TO CLOUD (VIP)
+- Added a one-click Upload Selected to Cloud button directly in Comp Saver's
+  action bar and Share tab.
+- In Multi-Select mode, packs and uploads only your selected saved comps as a
+  portable .flexpack; in normal mode, saves and uploads your active AE layer or
+  composition selection in one click.
+- Download and restore .flexpack backups straight from Cloud Vault back into
+  Comp Saver with automatic version adaptation and media relinking.
+
+FIXED: COMP SAVER & .FLEXPACK OFFLINE FOOTAGE BUGS
+- Fixed savePostComp saving projects in Temp (which wrote sender-only absolute
+  paths with ascendcount_base > 0): saved comps now write directly inside their
+  comp folder for clean portable relative (Footage)/ links plus a
+  footage_manifest.json index.
+- Fixed an After Effects bug where importing a .aep containing missing footage
+  under suppressed dialogs returned a FootageItem instead of the imported
+  FolderItem (causing "no composition found" and leaving media offline).
+- Added automatic deep media relinking on every Comp Saver import — repairing
+  both new and legacy Mac/Windows .flexpack files (including filenames with #,
+  &, +, %, spaces, and flat legacy (Footage)/ folders) — plus a one-click
+  "Relink Offline Media" repair button in Comp Saver > Share.
+- Fixed image sequence collection filtering and Cloud Vault .flexpack restore
+  when the Comp Saver tab has not been opened yet.
+
+NEW: NANO BANANA 3 STUDIO (EDITABLE LAYERS IN FLEX AI & SS TO AE)
+- Generate images directly as individual editable RGBA layers + live editable
+  text layers inside Flex AI Chat and Screenshot-to-AE.
+- Responsive content-aware Nano Banana 3 Studio controls (Auto, 9:16, 16:9, 1:1,
+  4:3 aspect ratios; 3-6 editable layers; Layers/Flat toggle).
+- Clear 402 Insufficient Credits notice card with direct link to add credits,
+  and sanitized SVG conversion fixes.
+
+UNCHANGED
+- Everything else: Winter Theme, Split Screen, Audio Studio, AutoCaptions,
+  Graph Editor, Motion Showcase, Text tab, Assets presets, Map Rigs, and your
+  saved settings.
