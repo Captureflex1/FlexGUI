@@ -1,0 +1,28 @@
+================================================================================
+FLEX ULTIMATE FOR PREMIERE PRO - WHAT'S NEW
+Version 3.1.4  -  December 2026
+================================================================================
+
+Redesigned zero-emoji Flex Cloud Vault checklist UI for Premiere Pro .kys
+shortcuts, preferences, workspaces, and Flex settings, plus clearer VIP-only
+cloud storage notices.
+
+BEFORE YOU START
+- Windows: quit Premiere Pro completely before you install.
+- Install over your current version with your usual ZXP installer, then restart
+  Premiere Pro once.
+- Your settings, theme, presets and downloaded templates are kept.
+
+UPGRADED: CLEAN CHECKMARK CLOUD UPLOAD MENU (ZERO EMOJI UI)
+- Clicking Upload Premiere Settings in Flex Settings ("Helps if you lost data
+  or resets pc") now opens a clean two-tab sheet (Upload | Cloud Files) with
+  monochrome vector icons and granular checkmarks for Premiere Keyboard
+  Shortcuts (.kys), Premiere Preferences & Workspaces, Flex Panel Settings, and
+  optional custom files (up to 1 GB per upload).
+- Clear Non-VIP Notice: explains honestly that Cloud Vault is VIP-only because
+  cloud storage costs the company money to run, with a direct Upgrade to VIP
+  ($2/mo) button.
+
+INCLUDES EVERYTHING FROM 3.1.3
+- 5 GB Flex Cloud Vault backup & 1-click restore.
+- Nano Banana 3 Studio editable layers in Flex AI Chat & SVG icon fixes.

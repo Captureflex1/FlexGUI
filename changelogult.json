@@ -1,8 +1,8 @@
 {
-  "id": "flex_ultimate_announcement_v3_1_3",
-  "title": "3.1.3",
-  "message": "♦️ **FLEX ULTIMATE V3.1.3 IS LIVE! (PREMIERE PRO)**\n\n**Flex Cloud Vault (5 GB · VIP Only)** for Premiere Pro `.kys` Shortcuts & Settings, **Nano Banana 3 Editable Layers** in Flex AI Chat, and **SVG Icon fixes**.\n\n*(Windows: quit Premiere Pro completely before you install. Then restart Premiere Pro once.)*\n\n♦️ **New: Flex Cloud Vault (5 GB · VIP Only)**\n* **Upload Premiere Settings to Cloud (Flex Settings):** *\"Helps if you lost data or resets pc\"* — back up your `.kys` keyboard shortcuts, Premiere preferences, custom layouts & Flex settings (max 1 GB/upload) and restore in 1 click after any reset.\n\n♦️ **New: Nano Banana 3 Studio (Editable Layers)**\n* Generate images directly as individual editable RGBA layers inside **Flex AI Chat** with a responsive content-aware Studio UI (`9:16`, `16:9`, `1:1`, `4:3`, 3–6 layers) and clean insufficient-credits redirect cards.\n\n♦️ **Fixes**\n* Fixed SVG icon Canvas parsing errors in the Icons tab and general Flex AI / Agents reliability polish.",
+  "id": "flex_ultimate_announcement_v3_1_4",
+  "title": "3.1.4",
+  "message": "**FLEX ULTIMATE V3.1.4 IS LIVE! (PREMIERE PRO)**\n\nRedesigned clean **Cloud Vault Checkmark Menu** (zero emojis) for uploading Premiere `.kys` shortcuts & settings, plus clearer VIP-only cloud storage notices.\n\n*(Windows: quit Premiere Pro completely before you install. Then restart Premiere Pro once.)*\n\n**What's New in 3.1.4**\n* **Cleaner Zero-Emoji Cloud UI:** Crisp monochrome vector icons, a simple **Upload | Cloud Files** layout, and granular checkmarks for Premiere `.kys` Shortcuts, Preferences & Workspaces, and Flex Panel Settings (*\"Helps if you lost data or resets pc\"*).\n* **Clear VIP Notice:** Non-VIP users get a clear, honest explanation that cloud backup is VIP-only because cloud storage costs the company money to run.\n* Includes all 3.1.3 Nano Banana 3 Editable Layers & SVG icon fixes.",
   "btnText": "Check Changelog",
-  "btnLink": "https://github.com/Captureflex1/FlexGUI/blob/main/FLEX_ULTIMATE_3.1.3_CHANGELOG.txt",
-  "versionBelow": "3.1.3"
+  "btnLink": "https://github.com/Captureflex1/FlexGUI/blob/main/FLEX_ULTIMATE_3.1.4_CHANGELOG.txt",
+  "versionBelow": "3.1.4"
 }

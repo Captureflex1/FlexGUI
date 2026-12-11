@@ -1,0 +1,34 @@
+================================================================================
+FLEX GUI PRO FOR AFTER EFFECTS - WHAT'S NEW
+Version 9.6.6  -  December 2026
+================================================================================
+
+Redesigned zero-emoji Flex Cloud Vault checklist UI: click Cloud to check any
+existing saved comps, AE shortcuts, preferences, or Flex settings to upload in
+one clean menu, plus clearer VIP-only cloud storage notices.
+
+BEFORE YOU START
+- Windows: quit After Effects completely before you install.
+- Install over your current version with your usual ZXP installer, then restart
+  After Effects once.
+- Your settings, theme and presets are kept.
+
+UPGRADED: CLEAN CHECKMARK CLOUD UPLOAD MENU (ZERO EMOJI UI)
+- Clicking Cloud in Comp Saver or Upload AE Settings in Flex Settings now opens
+  a clean two-tab sheet (Upload | Cloud Files) with monochrome vector icons and
+  a clear checkmark selection menu.
+- Existing Saved Comps Picker: browse, search, Select All / Clear, and check
+  any existing saved comps in your Comp Saver library (with category badges and
+  file sizes) to pack and upload straight to your 5 GB Flex Cloud Vault.
+- Granular AE Settings Backup ("Helps if you lost data or resets pc"): check
+  AE Keyboard Shortcuts, AE Preferences & Workspaces, and Flex Panel Settings
+  independently, plus optional custom file upload (up to 1 GB per request).
+- Clear Non-VIP Notice: explains honestly that Cloud Vault is VIP-only because
+  cloud storage costs the company money to run, with a direct Upgrade to VIP
+  ($2/mo) button.
+
+INCLUDES EVERYTHING FROM 9.6.5
+- Fixed Comp Saver & .flexpack offline media bugs (relative (Footage)/ links,
+  AE importFile FolderItem bug fix, #/&/+/% filenames, automatic deep relink
+  for new & legacy packs, and Relink Media repair button).
+- Nano Banana 3 Studio editable layers in Flex AI Chat.
