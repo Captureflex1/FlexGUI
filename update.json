@@ -1,15 +1,15 @@
 {
-  "version": "9.7.1",
+  "version": "9.7.2",
   "min_version": "9.0.0",
   "max_versions_behind": 4,
-  "message": "UPDATE v9.7.1 AVAILABLE \u2014 Install via Flex Product Manager",
+  "message": "UPDATE v9.7.2 AVAILABLE \u2014 Install via Flex Product Manager",
   "link": "https://www.captureflex.in/update?product=gui-pro",
   "cdn_link": "https://www.captureflex.in/update?product=gui-pro",
   "delivery": "product-manager-only",
   "force_update": false,
   "changelog": [
-    "Fixed ejected tabs asking for re-activation",
-    "Fixed Windows startup issue in After Effects after installing or updating",
-    "General stability and performance improvements"
+    "Fixed license activation rejecting valid keys on Windows After Effects",
+    "Fixed activation card layout clipping on scaled and wide panels",
+    "Clearer activation error messages with one-click retry and diagnostics copy"
   ]
 }

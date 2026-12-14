@@ -1,14 +1,15 @@
 {
-  "version": "3.2.1",
+  "version": "3.2.2",
   "min_version": "3.0.0",
   "max_versions_behind": 4,
-  "message": "UPDATE v3.2.1 AVAILABLE \u2014 Install via Flex Product Manager",
+  "message": "UPDATE v3.2.2 AVAILABLE \u2014 Install via Flex Product Manager",
   "link": "https://www.captureflex.in/update?product=ultimate",
   "cdn_link": "https://www.captureflex.in/update?product=ultimate",
   "delivery": "product-manager-only",
   "force_update": false,
   "changelog": [
-    "Fixed Windows startup issue in Premiere Pro after installing or updating",
-    "General stability and performance improvements"
+    "Improved Windows license activation reliability in Premiere Pro",
+    "Fixed activation card layout clipping on scaled and wide panels",
+    "Clearer activation error messages with one-click retry and diagnostics copy"
   ]
 }
