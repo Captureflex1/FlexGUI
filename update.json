@@ -1,16 +1,15 @@
 {
-  "version": "9.7.0",
+  "version": "9.7.1",
   "min_version": "9.0.0",
   "max_versions_behind": 4,
-  "message": "UPDATE v9.7.0 AVAILABLE — Install via Flex Product Manager",
+  "message": "UPDATE v9.7.1 AVAILABLE \u2014 Install via Flex Product Manager",
   "link": "https://www.captureflex.in/update?product=gui-pro",
   "cdn_link": "https://www.captureflex.in/update?product=gui-pro",
   "delivery": "product-manager-only",
   "force_update": false,
   "changelog": [
-    "One-click installation and automatic updates via Flex Product Manager (no ZXP files needed)",
-    "SaaS Effects 2.0 redesigned UI with instant interactive presets",
-    "Nested SFX pack support and direct folder import",
+    "Fixed ejected tabs asking for re-activation",
+    "Fixed Windows startup issue in After Effects after installing or updating",
     "General stability and performance improvements"
   ]
 }

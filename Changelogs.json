@@ -1,8 +1,8 @@
 {
-  "id": "flex_gui_pro_announcement_v9_7_0",
-  "title": "9.7.0",
-  "message": "**FLEX GUI PRO V9.7.0 IS LIVE! (AFTER EFFECTS)**\n\nRedesigned **SaaS Effects 2.0**, **Nested SFX Pack Import**, and one-click automatic updates through the new **Flex Product Manager**.\n\n**What's New in 9.7.0**\n* **New Flex Product Manager:** Sign in with Google or Email OTP and install or update Flex GUI Pro in one click — no manual `.zxp` files needed.\n* **Automatic Updates:** Future updates can download and install automatically inside the panel.\n* **SaaS Effects 2.0:** Rebuilt preset UI with faster previewing and cleaner controls.\n* **Nested SFX Packs & Direct Folder Import:** Import entire SFX folders with nested packs intact without re-categorizing files one by one.\n* **Stability & Performance:** Smoother panel startup and general bug fixes.",
+  "id": "flex_gui_pro_announcement_v9_7_1",
+  "title": "9.7.1",
+  "message": "**FLEX GUI PRO V9.7.1 IS LIVE! (AFTER EFFECTS)**\n\nImportant stability fixes for ejected tabs and Windows installations.\n\n**What's Fixed in 9.7.1**\n* **Ejected Tabs:** Fixed ejected tabs prompting for license activation again \u2014 they now stay unlocked seamlessly with your main panel.\n* **Windows Compatibility:** Fixed an issue on Windows where After Effects could show a lock error after installing or updating.\n* **General Stability:** Smoother startup and reliability improvements.",
   "btnText": "Get Product Manager",
   "btnLink": "https://www.captureflex.in/update?product=gui-pro",
-  "versionBelow": "9.7.0"
+  "versionBelow": "9.7.1"
 }

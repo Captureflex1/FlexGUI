@@ -1,15 +1,14 @@
 {
-  "version": "3.2.0",
+  "version": "3.2.1",
   "min_version": "3.0.0",
   "max_versions_behind": 4,
-  "message": "UPDATE v3.2.0 AVAILABLE — Install via Flex Product Manager",
+  "message": "UPDATE v3.2.1 AVAILABLE \u2014 Install via Flex Product Manager",
   "link": "https://www.captureflex.in/update?product=ultimate",
   "cdn_link": "https://www.captureflex.in/update?product=ultimate",
   "delivery": "product-manager-only",
   "force_update": false,
   "changelog": [
-    "One-click installation and automatic updates via Flex Product Manager (no ZXP files needed)",
-    "Nested SFX pack support and direct folder import",
+    "Fixed Windows startup issue in Premiere Pro after installing or updating",
     "General stability and performance improvements"
   ]
 }
