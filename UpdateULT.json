@@ -1,7 +1,15 @@
 {
-  "version": "3.1.4",
-  "message": "UPDATE v3.1.4 AVAILABLE",
-  "link": "https://flex-downloads.captureflex-in.workers.dev/flex-ultimate/3.1.4/FlexUltimate.zxp",
+  "version": "3.2.0",
+  "min_version": "3.0.0",
+  "max_versions_behind": 4,
+  "message": "UPDATE v3.2.0 AVAILABLE — Install via Flex Product Manager",
+  "link": "https://www.captureflex.in/update?product=ultimate",
+  "cdn_link": "https://www.captureflex.in/update?product=ultimate",
+  "delivery": "product-manager-only",
   "force_update": false,
-  "cdn_link": "https://flex-downloads.captureflex-in.workers.dev/flex-ultimate/3.1.4/FlexUltimate.zxp"
+  "changelog": [
+    "One-click installation and automatic updates via Flex Product Manager (no ZXP files needed)",
+    "Nested SFX pack support and direct folder import",
+    "General stability and performance improvements"
+  ]
 }

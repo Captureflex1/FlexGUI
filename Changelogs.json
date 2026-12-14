@@ -1,8 +1,8 @@
 {
-  "id": "flex_gui_pro_announcement_v9_6_6",
-  "title": "9.6.6",
-  "message": "**FLEX GUI PRO V9.6.6 IS LIVE! (AFTER EFFECTS)**\n\nRedesigned clean **Cloud Vault Checkmark Menu** (zero emojis) for uploading any **existing saved comps** and **AE settings**, plus clearer VIP-only cloud storage notices.\n\n*(Windows: quit After Effects completely before you install. Then restart After Effects once.)*\n\n**What's New in 9.6.6**\n* **Upload Existing Saved Comps (Checkmark Menu):** Click **Cloud** in Comp Saver to search, check any existing saved comps (with category pills & sizes), and upload them together as a `.flexpack` in one click.\n* **Cleaner Zero-Emoji UI:** Crisp monochrome vector icons, a simple **Upload | Cloud Files** layout, and granular checkboxes for AE Shortcuts, AE Preferences & Workspaces, and Flex Panel Settings (*\"Helps if you lost data or resets pc\"*).\n* **Clear VIP Notice:** Non-VIP users get a clear, honest explanation that cloud backup is VIP-only because cloud storage costs the company money to run.\n* Includes all 9.6.5 `.flexpack` offline-media fixes & Nano Banana 3 Editable Layers.",
-  "btnText": "Check Changelog",
-  "btnLink": "https://github.com/Captureflex1/FlexGUI/blob/main/FLEX_GUI_PRO_9.6.6_CHANGELOG.txt",
-  "versionBelow": "9.6.6"
+  "id": "flex_gui_pro_announcement_v9_7_0",
+  "title": "9.7.0",
+  "message": "**FLEX GUI PRO V9.7.0 IS LIVE! (AFTER EFFECTS)**\n\nRedesigned **SaaS Effects 2.0**, **Nested SFX Pack Import**, and one-click automatic updates through the new **Flex Product Manager**.\n\n**What's New in 9.7.0**\n* **New Flex Product Manager:** Sign in with Google or Email OTP and install or update Flex GUI Pro in one click — no manual `.zxp` files needed.\n* **Automatic Updates:** Future updates can download and install automatically inside the panel.\n* **SaaS Effects 2.0:** Rebuilt preset UI with faster previewing and cleaner controls.\n* **Nested SFX Packs & Direct Folder Import:** Import entire SFX folders with nested packs intact without re-categorizing files one by one.\n* **Stability & Performance:** Smoother panel startup and general bug fixes.",
+  "btnText": "Get Product Manager",
+  "btnLink": "https://www.captureflex.in/update?product=gui-pro",
+  "versionBelow": "9.7.0"
 }

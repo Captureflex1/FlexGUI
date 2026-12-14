@@ -1,8 +1,8 @@
 {
-  "id": "flex_ultimate_announcement_v3_1_4",
-  "title": "3.1.4",
-  "message": "**FLEX ULTIMATE V3.1.4 IS LIVE! (PREMIERE PRO)**\n\nRedesigned clean **Cloud Vault Checkmark Menu** (zero emojis) for uploading Premiere `.kys` shortcuts & settings, plus clearer VIP-only cloud storage notices.\n\n*(Windows: quit Premiere Pro completely before you install. Then restart Premiere Pro once.)*\n\n**What's New in 3.1.4**\n* **Cleaner Zero-Emoji Cloud UI:** Crisp monochrome vector icons, a simple **Upload | Cloud Files** layout, and granular checkmarks for Premiere `.kys` Shortcuts, Preferences & Workspaces, and Flex Panel Settings (*\"Helps if you lost data or resets pc\"*).\n* **Clear VIP Notice:** Non-VIP users get a clear, honest explanation that cloud backup is VIP-only because cloud storage costs the company money to run.\n* Includes all 3.1.3 Nano Banana 3 Editable Layers & SVG icon fixes.",
-  "btnText": "Check Changelog",
-  "btnLink": "https://github.com/Captureflex1/FlexGUI/blob/main/FLEX_ULTIMATE_3.1.4_CHANGELOG.txt",
-  "versionBelow": "3.1.4"
+  "id": "flex_ultimate_announcement_v3_2_0",
+  "title": "3.2.0",
+  "message": "**FLEX ULTIMATE V3.2.0 IS LIVE! (PREMIERE PRO)**\n\n**Nested SFX Pack Import** and one-click automatic updates through the new **Flex Product Manager**.\n\n**What's New in 3.2.0**\n* **New Flex Product Manager:** Sign in with Google or Email OTP and install or update Flex ULTIMATE in one click — no manual `.zxp` files needed.\n* **Automatic Updates:** Future updates can download and install automatically inside the panel.\n* **Nested SFX Packs & Direct Folder Import:** Import entire SFX folders with nested packs intact without re-categorizing files one by one.\n* **Stability & Performance:** Smoother panel startup and general bug fixes.",
+  "btnText": "Get Product Manager",
+  "btnLink": "https://www.captureflex.in/update?product=ultimate",
+  "versionBelow": "3.2.0"
 }

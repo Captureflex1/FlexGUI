@@ -1,27 +1,37 @@
 {
-  "version": "2.6.2",
-  "display": "2.1.2",
-  "message": "Fixes panel updates that failed with \"EPERM: operation not permitted\" on Windows and macOS: when the panels folder belongs to an administrator, the app now asks for approval once instead of failing, and never removes a working panel. A panel left blank by an earlier update can be repaired from Home. Add-ons now lists every Flex app and plug-in on your computer, with MapRigs, Flex Studio, the free plug-ins and more.",
+  "version": "3.0.0",
+  "display": "3.0.0",
+  "message": "All-new lightweight Flex Product Manager (under 4 MB) with Google & Email OTP sign-in, one-click direct installation into After Effects & Premiere Pro (no ZXP files needed), Local Caption Models, Add-ons, and one-click panel repair.",
   "force_update": false,
   "downloads": {
-    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/2.6.2/Flex.Product.Manager-2.6.2-arm64.dmg",
-    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/2.6.2/Flex.Product.Manager-2.6.2-x64.dmg",
-    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/2.6.2/Flex.Product.Manager.Setup.2.6.2.exe"
+    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.0/Flex-Product-Manager-3.0.0-Mac-Universal.dmg",
+    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.0/Flex-Product-Manager-3.0.0-Mac-Universal.dmg",
+    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.0/Flex-Product-Manager-3.0.0-Mac-Universal.zip",
+    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.0/Flex-Product-Manager-3.0.0-Windows-x64.exe",
+    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.0/Flex-Product-Manager-3.0.0-Windows-x64.zip"
   },
   "checksums": {
     "mac-arm64": {
-      "sha256": "5b1ef41fdfffea8a835f8b73fbd338068b3f150a197bfa260944efb34d9930b7",
-      "size": 119556531
+      "sha256": "0a0fd2a64a6f0da4487c7e15f0956d93d646865ed7ff64372132cb5c27bfccd5",
+      "size": 3447836
     },
     "mac-x64": {
-      "sha256": "1cc13e8dd609c64370e24bc258026e7fb1464e13fd802334780d384b8c37f604",
-      "size": 124518297
+      "sha256": "0a0fd2a64a6f0da4487c7e15f0956d93d646865ed7ff64372132cb5c27bfccd5",
+      "size": 3447836
+    },
+    "mac-zip": {
+      "sha256": "1cda787e2e5ade3e0f8fab5a479df75b7e288493f4268d83695b5f9367362543",
+      "size": 2949725
     },
     "win": {
-      "sha256": "bc00c7bd954cd38846ca71faf49117067919db535a91d3abf493004f422c4569",
-      "size": 104002682
+      "sha256": "fb535526ea067006a16681fa0c1235bfb41fb1994d73022cc71202bb40d82102",
+      "size": 3231744
+    },
+    "win-zip": {
+      "sha256": "3a1fdccb7a6a0dd8625f0b9a44fefbc175df1d52858195a44bf28fdd99ec8165",
+      "size": 1514804
     }
   },
-  "zip": "https://github.com/Captureflex1/FlexGUI/releases/download/Flexv1.2/Flex.Product.Manager.2.6.2.zip",
-  "zip_sha256": "cf091d4a267d746f6823a2942414b1e6141289349f9374e5a183bbcce400d6fb"
+  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.0/Flex-Product-Manager-3.0.0-Mac-Universal.zip",
+  "zip_sha256": "1cda787e2e5ade3e0f8fab5a479df75b7e288493f4268d83695b5f9367362543"
 }

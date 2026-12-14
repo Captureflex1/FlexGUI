@@ -1,7 +1,16 @@
 {
-  "version": "9.6.6",
-  "message": "UPDATE v9.6.6 AVAILABLE",
-  "link": "https://flex-downloads.captureflex-in.workers.dev/flex-gui-pro/9.6.6/Flex.zxp",
+  "version": "9.7.0",
+  "min_version": "9.0.0",
+  "max_versions_behind": 4,
+  "message": "UPDATE v9.7.0 AVAILABLE — Install via Flex Product Manager",
+  "link": "https://www.captureflex.in/update?product=gui-pro",
+  "cdn_link": "https://www.captureflex.in/update?product=gui-pro",
+  "delivery": "product-manager-only",
   "force_update": false,
-  "cdn_link": "https://flex-downloads.captureflex-in.workers.dev/flex-gui-pro/9.6.6/Flex.zxp"
+  "changelog": [
+    "One-click installation and automatic updates via Flex Product Manager (no ZXP files needed)",
+    "SaaS Effects 2.0 redesigned UI with instant interactive presets",
+    "Nested SFX pack support and direct folder import",
+    "General stability and performance improvements"
+  ]
 }
