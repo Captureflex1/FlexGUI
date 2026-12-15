@@ -1,15 +1,17 @@
 {
-  "version": "3.2.3",
+  "version": "3.2.4",
   "min_version": "3.0.0",
   "max_versions_behind": 4,
-  "message": "UPDATE v3.2.3 AVAILABLE \u2014 Install via Flex Product Manager",
+  "message": "UPDATE v3.2.4 AVAILABLE \u2014 Install via Flex Product Manager",
   "link": "https://www.captureflex.in/update?product=ultimate",
   "cdn_link": "https://www.captureflex.in/update?product=ultimate",
   "delivery": "product-manager-only",
   "force_update": false,
   "changelog": [
-    "Automatic offline license unlock through Flex Product Manager when Premiere Pro is firewalled or offline",
-    "Added live Unlock via Product Manager button directly on the activation screen (no restart needed)",
-    "General stability and activation reliability improvements"
+    "Fixed Motion Tracking and FX tools showing \"older engine is still running\" on Premiere Pro launch",
+    "Fixed Paste Image on Windows and macOS so copied screenshots reliably import and place onto the active timeline without overwriting edits",
+    "Fixed host module loading across Timeline Ops, Graph Bake, Silence Tools, Nest Saver, and Shortcuts",
+    "MY TEMPLATES now preserves imported subfolders and lets you remove individual folders or clear all templates",
+    "General stability and performance improvements"
   ]
 }

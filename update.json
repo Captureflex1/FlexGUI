@@ -1,15 +1,14 @@
 {
-  "version": "9.7.3",
+  "version": "9.7.4",
   "min_version": "9.0.0",
   "max_versions_behind": 4,
-  "message": "UPDATE v9.7.3 AVAILABLE \u2014 Install via Flex Product Manager",
+  "message": "UPDATE v9.7.4 AVAILABLE \u2014 Install via Flex Product Manager",
   "link": "https://www.captureflex.in/update?product=gui-pro",
   "cdn_link": "https://www.captureflex.in/update?product=gui-pro",
   "delivery": "product-manager-only",
   "force_update": false,
   "changelog": [
-    "Automatic offline license unlock through Flex Product Manager when After Effects is firewalled or offline",
-    "Added live Unlock via Product Manager button directly on the activation screen (no restart needed)",
-    "General stability and activation reliability improvements"
+    "Fixed host engine initialization so all panel tools and expressions load reliably on launch",
+    "General stability and performance improvements"
   ]
 }
