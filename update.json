@@ -1,13 +1,15 @@
 {
-  "version": "9.7.4",
+  "version": "9.7.5",
   "min_version": "9.0.0",
   "max_versions_behind": 4,
-  "message": "UPDATE v9.7.4 AVAILABLE \u2014 Install via Flex Product Manager",
+  "message": "UPDATE v9.7.5 AVAILABLE \u2014 Install via Flex Product Manager",
   "link": "https://www.captureflex.in/update?product=gui-pro",
   "cdn_link": "https://www.captureflex.in/update?product=gui-pro",
   "delivery": "product-manager-only",
   "force_update": false,
   "changelog": [
+    "Fixed Text Animator presets not applying to selected text layers (including scale and blur animator properties)",
+    "Improved Text Animator feedback when no text layer is selected instead of showing a false success message",
     "Fixed host engine initialization so all panel tools and expressions load reliably on launch",
     "General stability and performance improvements"
   ]
