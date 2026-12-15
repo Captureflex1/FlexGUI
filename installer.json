@@ -1,37 +1,37 @@
 {
-  "version": "3.0.3",
-  "display": "3.0.3",
-  "message": "Flex Product Manager v3.0.3 \u2014 adds Windows app icon, automatic update checks, and 1-click self-updates.",
+  "version": "3.0.4",
+  "display": "3.0.4",
+  "message": "Flex Product Manager v3.0.4 \u2014 fixes Windows one-time shared folder permission staying resolved across all Adobe folders, includes Windows app icon and 1-click updates.",
   "force_update": false,
   "downloads": {
-    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.3/Flex-Product-Manager-3.0.3-Mac-Universal.dmg",
-    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.3/Flex-Product-Manager-3.0.3-Mac-Universal.dmg",
-    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.3/Flex-Product-Manager-3.0.3-Mac-Universal.zip",
-    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.3/Flex-Product-Manager-3.0.3-Windows-x64.exe",
-    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.3/Flex-Product-Manager-3.0.3-Windows-x64.zip"
+    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.4/Flex-Product-Manager-3.0.4-Mac-Universal.dmg",
+    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.4/Flex-Product-Manager-3.0.4-Mac-Universal.dmg",
+    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.4/Flex-Product-Manager-3.0.4-Mac-Universal.zip",
+    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.4/Flex-Product-Manager-3.0.4-Windows-x64.exe",
+    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.4/Flex-Product-Manager-3.0.4-Windows-x64.zip"
   },
   "checksums": {
     "mac-arm64": {
-      "sha256": "23eace3607e1565a16775250d28ecd5f39528563f7dc6591e81928e957716862",
-      "size": 3513232
+      "sha256": "74787d4ce92ebdfaec2ac5804e3ac3c1fee1f2bc2989c6c863d1ebc0185020a8",
+      "size": 3513886
     },
     "mac-x64": {
-      "sha256": "23eace3607e1565a16775250d28ecd5f39528563f7dc6591e81928e957716862",
-      "size": 3513232
+      "sha256": "74787d4ce92ebdfaec2ac5804e3ac3c1fee1f2bc2989c6c863d1ebc0185020a8",
+      "size": 3513886
     },
     "mac-zip": {
-      "sha256": "a0f928ca6e23f14f6e0666d53449e3d77b1b8669f27196c52e191c2f05a4e02c",
-      "size": 3011077
+      "sha256": "986533f8606e606ae98f1aea7de91f643a7b34e4ac856144d89d959692ca9136",
+      "size": 3011889
     },
     "win": {
-      "sha256": "7d8e108b8728f5124efbe17feea1a33e910549bcec222fa25feee564f85e71ad",
-      "size": 3372032
+      "sha256": "b877b2f73e79d491bd606d1e437dd94e929336d16cdae0e9b759bcfe8ead3cea",
+      "size": 3375616
     },
     "win-zip": {
-      "sha256": "52dc35bd809748987628f07f4152b95fe4673567dd1a3148a2c79a45eb6d559f",
-      "size": 1578531
+      "sha256": "f71422d75f88fdccb4e5dda5db3d349bbb367fb7ae0890fafe5bbf08c3ad3f21",
+      "size": 1579238
     }
   },
-  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.3/Flex-Product-Manager-3.0.3-Mac-Universal.zip",
-  "zip_sha256": "a0f928ca6e23f14f6e0666d53449e3d77b1b8669f27196c52e191c2f05a4e02c"
+  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.4/Flex-Product-Manager-3.0.4-Mac-Universal.zip",
+  "zip_sha256": "986533f8606e606ae98f1aea7de91f643a7b34e4ac856144d89d959692ca9136"
 }
