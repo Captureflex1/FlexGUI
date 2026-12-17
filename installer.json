@@ -1,58 +1,58 @@
 {
-  "version": "3.0.8",
-  "display": "3.0.8",
+  "version": "3.0.9",
+  "display": "3.0.9",
   "released_at": "2026-12-17",
-  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Mac-Universal.dmg",
+  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.9/Flex-Product-Manager-3.0.9-Mac-Universal.dmg",
   "downloads": {
-    "mac": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Mac-Universal.dmg",
-    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Mac-Universal.dmg",
-    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Mac-Universal.dmg",
-    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Mac-Universal.zip",
-    "windows": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Windows-x64.exe",
-    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Windows-x64.exe",
-    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Windows-x64.zip"
+    "mac": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.9/Flex-Product-Manager-3.0.9-Mac-Universal.dmg",
+    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.9/Flex-Product-Manager-3.0.9-Mac-Universal.dmg",
+    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.9/Flex-Product-Manager-3.0.9-Mac-Universal.dmg",
+    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.9/Flex-Product-Manager-3.0.9-Mac-Universal.zip",
+    "windows": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.9/Flex-Product-Manager-3.0.9-Windows-x64.exe",
+    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.9/Flex-Product-Manager-3.0.9-Windows-x64.exe",
+    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.9/Flex-Product-Manager-3.0.9-Windows-x64.zip"
   },
   "checksums": {
     "mac-arm64": {
-      "sha256": "f4af727b54e19c609ed60d203649f88901d3b64face31e6c0fc8d297860769c0",
-      "size": 7273153
+      "sha256": "0b2a595eba257c75cf067b02ee5a2f56406ff19f5d7b24f60052428530bf0e91",
+      "size": 7272849
     },
     "mac-x64": {
-      "sha256": "f4af727b54e19c609ed60d203649f88901d3b64face31e6c0fc8d297860769c0",
-      "size": 7273153
+      "sha256": "0b2a595eba257c75cf067b02ee5a2f56406ff19f5d7b24f60052428530bf0e91",
+      "size": 7272849
     },
     "mac-zip": {
-      "sha256": "9240f8c7a0568e0d401dab45d76f7919d47ecd260a87661f3aa91e5b7f9cfb0c",
-      "size": 6631953
+      "sha256": "13288494e9ae17ae6ab88a30314e9c79f908aa6653ce5908b83ffc2a75c56788",
+      "size": 6631598
     },
     "win": {
-      "sha256": "5f22c42aa4434489039e69b37a8997403d777f93f5c62062619b161dd09bdcb3",
-      "size": 12182016
+      "sha256": "1d7cd4ae4c7b42ec1187b0ebde1c91acf253ee94ba4d18d115fdbc3784e62bb0",
+      "size": 12182528
     },
     "win-zip": {
-      "sha256": "dc260c09cfde4ff8bcc359919ff4332d64fd5850649af456c360ea14b7f326fa",
-      "size": 5276643
+      "sha256": "d09babb754938e1da587557b7bfbee44f03b1d741dc75a7ba588e05505e78d8f",
+      "size": 5276549
     }
   },
   "assets": {
     "mac": {
-      "url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Mac-Universal.dmg",
-      "zip_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Mac-Universal.zip",
-      "sha256": "9240f8c7a0568e0d401dab45d76f7919d47ecd260a87661f3aa91e5b7f9cfb0c",
-      "dmg_sha256": "f4af727b54e19c609ed60d203649f88901d3b64face31e6c0fc8d297860769c0",
-      "size": 6631953,
-      "dmg_size": 7273153
+      "url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.9/Flex-Product-Manager-3.0.9-Mac-Universal.dmg",
+      "zip_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.9/Flex-Product-Manager-3.0.9-Mac-Universal.zip",
+      "sha256": "13288494e9ae17ae6ab88a30314e9c79f908aa6653ce5908b83ffc2a75c56788",
+      "dmg_sha256": "0b2a595eba257c75cf067b02ee5a2f56406ff19f5d7b24f60052428530bf0e91",
+      "size": 6631598,
+      "dmg_size": 7272849
     },
     "windows": {
-      "url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Windows-x64.exe",
-      "zip_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Windows-x64.zip",
-      "sha256": "dc260c09cfde4ff8bcc359919ff4332d64fd5850649af456c360ea14b7f326fa",
-      "exe_sha256": "5f22c42aa4434489039e69b37a8997403d777f93f5c62062619b161dd09bdcb3",
-      "size": 5276643,
-      "exe_size": 12182016
+      "url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.9/Flex-Product-Manager-3.0.9-Windows-x64.exe",
+      "zip_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.9/Flex-Product-Manager-3.0.9-Windows-x64.zip",
+      "sha256": "d09babb754938e1da587557b7bfbee44f03b1d741dc75a7ba588e05505e78d8f",
+      "exe_sha256": "1d7cd4ae4c7b42ec1187b0ebde1c91acf253ee94ba4d18d115fdbc3784e62bb0",
+      "size": 5276549,
+      "exe_size": 12182528
     }
   },
-  "sha256": "9240f8c7a0568e0d401dab45d76f7919d47ecd260a87661f3aa91e5b7f9cfb0c",
-  "message": "Fix SESSION_EXPIRED sign-in error (full token preservation) and improve 1-click self-update & reopen.",
-  "notes": "Fix SESSION_EXPIRED sign-in error (full token preservation) and improve 1-click self-update & reopen."
+  "sha256": "13288494e9ae17ae6ab88a30314e9c79f908aa6653ce5908b83ffc2a75c56788",
+  "message": "Fix self-update version badge/reporting (3.0.9) and resolve SESSION_EXPIRED sign-in issue.",
+  "notes": "Fix self-update version badge/reporting (3.0.9) and resolve SESSION_EXPIRED sign-in issue."
 }
