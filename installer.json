@@ -1,35 +1,58 @@
 {
-  "version": "3.0.7",
-  "display": "3.0.7",
+  "version": "3.0.8",
+  "display": "3.0.8",
   "released_at": "2026-12-17",
-  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Mac-Universal.dmg",
+  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Mac-Universal.dmg",
   "downloads": {
-    "mac": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Mac-Universal.dmg",
-    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Mac-Universal.dmg",
-    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Mac-Universal.dmg",
-    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Mac-Universal.zip",
-    "windows": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Windows-x64.exe",
-    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Windows-x64.exe",
-    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Windows-x64.zip"
+    "mac": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Mac-Universal.dmg",
+    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Mac-Universal.dmg",
+    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Mac-Universal.dmg",
+    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Mac-Universal.zip",
+    "windows": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Windows-x64.exe",
+    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Windows-x64.exe",
+    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Windows-x64.zip"
+  },
+  "checksums": {
+    "mac-arm64": {
+      "sha256": "f4af727b54e19c609ed60d203649f88901d3b64face31e6c0fc8d297860769c0",
+      "size": 7273153
+    },
+    "mac-x64": {
+      "sha256": "f4af727b54e19c609ed60d203649f88901d3b64face31e6c0fc8d297860769c0",
+      "size": 7273153
+    },
+    "mac-zip": {
+      "sha256": "9240f8c7a0568e0d401dab45d76f7919d47ecd260a87661f3aa91e5b7f9cfb0c",
+      "size": 6631953
+    },
+    "win": {
+      "sha256": "5f22c42aa4434489039e69b37a8997403d777f93f5c62062619b161dd09bdcb3",
+      "size": 12182016
+    },
+    "win-zip": {
+      "sha256": "dc260c09cfde4ff8bcc359919ff4332d64fd5850649af456c360ea14b7f326fa",
+      "size": 5276643
+    }
   },
   "assets": {
     "mac": {
-      "url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Mac-Universal.dmg",
-      "zip_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Mac-Universal.zip",
-      "sha256": "faf6d3b3f03bfaef0c88513afc567743d933913da59aec9cece5bd9d487bebc6",
-      "dmg_sha256": "4c94d63718fcab6ef5d78aba80d9ffe1d114870ccbf514d7a54da2641796550c",
-      "size": 6630936,
-      "dmg_size": 7272243
+      "url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Mac-Universal.dmg",
+      "zip_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Mac-Universal.zip",
+      "sha256": "9240f8c7a0568e0d401dab45d76f7919d47ecd260a87661f3aa91e5b7f9cfb0c",
+      "dmg_sha256": "f4af727b54e19c609ed60d203649f88901d3b64face31e6c0fc8d297860769c0",
+      "size": 6631953,
+      "dmg_size": 7273153
     },
     "windows": {
-      "url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Windows-x64.exe",
-      "zip_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Windows-x64.zip",
-      "sha256": "b48d963e8ec55490599fdd5ec663eaf20eb8673c08c5ecd6de1604500bcab468",
-      "exe_sha256": "523c545fa36ffdfb119e7d15980c5b82a6237d0bb2a50cbe580ccf00b62298d0",
-      "size": 5276406,
-      "exe_size": 12180992
+      "url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Windows-x64.exe",
+      "zip_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.8/Flex-Product-Manager-3.0.8-Windows-x64.zip",
+      "sha256": "dc260c09cfde4ff8bcc359919ff4332d64fd5850649af456c360ea14b7f326fa",
+      "exe_sha256": "5f22c42aa4434489039e69b37a8997403d777f93f5c62062619b161dd09bdcb3",
+      "size": 5276643,
+      "exe_size": 12182016
     }
   },
-  "sha256": "faf6d3b3f03bfaef0c88513afc567743d933913da59aec9cece5bd9d487bebc6",
-  "notes": "Fix Cmd+V and Ctrl+V paste in OTP verification and login inputs (native macOS Edit menu + Win32/pbpaste clipboard RPC)."
+  "sha256": "9240f8c7a0568e0d401dab45d76f7919d47ecd260a87661f3aa91e5b7f9cfb0c",
+  "message": "Fix SESSION_EXPIRED sign-in error (full token preservation) and improve 1-click self-update & reopen.",
+  "notes": "Fix SESSION_EXPIRED sign-in error (full token preservation) and improve 1-click self-update & reopen."
 }
