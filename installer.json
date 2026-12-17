@@ -1,37 +1,35 @@
 {
-  "version": "3.0.6",
-  "display": "3.0.6",
-  "message": "Flex Product Manager v3.0.6 \u2014 fixes sign-in failure on macOS/Windows computers whose device name contains curly apostrophes (e.g. Rave\u2019s Mac mini) or Unicode characters, plus login-screen auto-updater.",
-  "force_update": false,
+  "version": "3.0.7",
+  "display": "3.0.7",
+  "released_at": "2026-12-17",
+  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Mac-Universal.dmg",
   "downloads": {
-    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.6/Flex-Product-Manager-3.0.6-Mac-Universal.dmg",
-    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.6/Flex-Product-Manager-3.0.6-Mac-Universal.dmg",
-    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.6/Flex-Product-Manager-3.0.6-Mac-Universal.zip",
-    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.6/Flex-Product-Manager-3.0.6-Windows-x64.exe",
-    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.6/Flex-Product-Manager-3.0.6-Windows-x64.zip"
+    "mac": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Mac-Universal.dmg",
+    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Mac-Universal.dmg",
+    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Mac-Universal.dmg",
+    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Mac-Universal.zip",
+    "windows": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Windows-x64.exe",
+    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Windows-x64.exe",
+    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Windows-x64.zip"
   },
-  "checksums": {
-    "mac-arm64": {
-      "sha256": "ade267c907c662d9039879da8af7385f934141f98bbc888e1e0529c89472bf90",
-      "size": 7263963
+  "assets": {
+    "mac": {
+      "url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Mac-Universal.dmg",
+      "zip_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Mac-Universal.zip",
+      "sha256": "faf6d3b3f03bfaef0c88513afc567743d933913da59aec9cece5bd9d487bebc6",
+      "dmg_sha256": "4c94d63718fcab6ef5d78aba80d9ffe1d114870ccbf514d7a54da2641796550c",
+      "size": 6630936,
+      "dmg_size": 7272243
     },
-    "mac-x64": {
-      "sha256": "ade267c907c662d9039879da8af7385f934141f98bbc888e1e0529c89472bf90",
-      "size": 7263963
-    },
-    "mac-zip": {
-      "sha256": "e6e5c0cadd3f81b3a2c59e9579dc8eaf638cbb4994b906c48f81a3538a3eec61",
-      "size": 6624529
-    },
-    "win": {
-      "sha256": "812e0bbd953ee030c1a366b6f541ae59078c8da09582d3fc43b7e1b9b81df5cb",
-      "size": 12180480
-    },
-    "win-zip": {
-      "sha256": "31c7d047c91bbd7c2083a7eafb5e06d4226c1e0180bfdb29a3bd176903efba39",
-      "size": 5273350
+    "windows": {
+      "url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Windows-x64.exe",
+      "zip_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.7/Flex-Product-Manager-3.0.7-Windows-x64.zip",
+      "sha256": "b48d963e8ec55490599fdd5ec663eaf20eb8673c08c5ecd6de1604500bcab468",
+      "exe_sha256": "523c545fa36ffdfb119e7d15980c5b82a6237d0bb2a50cbe580ccf00b62298d0",
+      "size": 5276406,
+      "exe_size": 12180992
     }
   },
-  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.6/Flex-Product-Manager-3.0.6-Mac-Universal.zip",
-  "zip_sha256": "e6e5c0cadd3f81b3a2c59e9579dc8eaf638cbb4994b906c48f81a3538a3eec61"
+  "sha256": "faf6d3b3f03bfaef0c88513afc567743d933913da59aec9cece5bd9d487bebc6",
+  "notes": "Fix Cmd+V and Ctrl+V paste in OTP verification and login inputs (native macOS Edit menu + Win32/pbpaste clipboard RPC)."
 }
