@@ -1,67 +1,67 @@
 {
-  "version": "3.0.11",
-  "display": "3.0.11",
+  "version": "3.0.12",
+  "display": "3.0.12",
   "released_at": "2026-12-19",
-  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.11/Flex-Product-Manager-3.0.11-Mac-Universal.dmg",
+  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Mac-Universal.dmg",
   "downloads": {
-    "mac": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.11/Flex-Product-Manager-3.0.11-Mac-Universal.dmg",
-    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.11/Flex-Product-Manager-3.0.11-Mac-Universal.dmg",
-    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.11/Flex-Product-Manager-3.0.11-Mac-Universal.dmg",
-    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.11/Flex-Product-Manager-3.0.11-Mac-Universal.zip",
-    "windows": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.11/Flex-Product-Manager-3.0.11-Windows-x64.msi",
-    "win-msi": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.11/Flex-Product-Manager-3.0.11-Windows-x64.msi",
-    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.11/Flex-Product-Manager-3.0.11-Windows-x64.exe",
-    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.11/Flex-Product-Manager-3.0.11-Windows-x64.zip"
+    "mac": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Mac-Universal.dmg",
+    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Mac-Universal.dmg",
+    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Mac-Universal.dmg",
+    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Mac-Universal.zip",
+    "windows": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Windows-x64.msi",
+    "win-msi": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Windows-x64.msi",
+    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Windows-x64.exe",
+    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Windows-x64.zip"
   },
   "checksums": {
     "mac-arm64": {
-      "sha256": "1fb931a07c3473d07122b15458d6b75dbf231c4ef6a29253cf7172cc6848d8c6",
-      "size": 11041359
+      "sha256": "bbc03f3e33a8350b258cb0f61c553bb7e299ed7a3ada3658b7c59ba6cad4e34b",
+      "size": 11093472
     },
     "mac-x64": {
-      "sha256": "1fb931a07c3473d07122b15458d6b75dbf231c4ef6a29253cf7172cc6848d8c6",
-      "size": 11041359
+      "sha256": "bbc03f3e33a8350b258cb0f61c553bb7e299ed7a3ada3658b7c59ba6cad4e34b",
+      "size": 11093472
     },
     "mac-zip": {
-      "sha256": "3692dc325594b87bf90c8823cbea3effb1aeea0b74ceacd85ad9251d8d8c9130",
-      "size": 10076126
+      "sha256": "5f2e4e5a802e88f358bc52f28cd84ac2d47eb5f257dc4b096f5cad63c37205b5",
+      "size": 10123730
     },
     "win-msi": {
-      "sha256": "72f2ffad5a10a8488b74bbe05b8190295db3f338508477394de9d7c3ef5b24e2",
-      "size": 3082240
+      "sha256": "65d2be08df4465f8eb025bef7165a1b133e7c5160a8787d2a1598cb1f524e4d2",
+      "size": 3133440
     },
     "win": {
-      "sha256": "3422a013449ee50c6292327ae64c763f8a2b96a7c637304e5612ccbfeb75db0d",
-      "size": 7168250
+      "sha256": "481088ce902fbf1cc8c956fdf15ac77f9f8453de8f22a3edd0fa9603e6569859",
+      "size": 7263482
     },
     "win-zip": {
-      "sha256": "cf46373032858894a6db8f1c9ec273ec2e443f35df4fe6b14bde461292e90c42",
-      "size": 2877023
+      "sha256": "47bedfea119a4fe9f9e6bce6cdec86466ef6dda3d35fdee09cadd790ef4d823f",
+      "size": 2922452
     }
   },
   "assets": {
     "mac": {
-      "url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.11/Flex-Product-Manager-3.0.11-Mac-Universal.dmg",
-      "zip_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.11/Flex-Product-Manager-3.0.11-Mac-Universal.zip",
-      "sha256": "3692dc325594b87bf90c8823cbea3effb1aeea0b74ceacd85ad9251d8d8c9130",
-      "dmg_sha256": "1fb931a07c3473d07122b15458d6b75dbf231c4ef6a29253cf7172cc6848d8c6",
-      "size": 10076126,
-      "dmg_size": 11041359
+      "url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Mac-Universal.dmg",
+      "zip_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Mac-Universal.zip",
+      "sha256": "5f2e4e5a802e88f358bc52f28cd84ac2d47eb5f257dc4b096f5cad63c37205b5",
+      "dmg_sha256": "bbc03f3e33a8350b258cb0f61c553bb7e299ed7a3ada3658b7c59ba6cad4e34b",
+      "size": 10123730,
+      "dmg_size": 11093472
     },
     "windows": {
-      "url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.11/Flex-Product-Manager-3.0.11-Windows-x64.msi",
-      "msi_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.11/Flex-Product-Manager-3.0.11-Windows-x64.msi",
-      "exe_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.11/Flex-Product-Manager-3.0.11-Windows-x64.exe",
-      "zip_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.11/Flex-Product-Manager-3.0.11-Windows-x64.zip",
-      "sha256": "cf46373032858894a6db8f1c9ec273ec2e443f35df4fe6b14bde461292e90c42",
-      "msi_sha256": "72f2ffad5a10a8488b74bbe05b8190295db3f338508477394de9d7c3ef5b24e2",
-      "exe_sha256": "3422a013449ee50c6292327ae64c763f8a2b96a7c637304e5612ccbfeb75db0d",
-      "size": 2877023,
-      "msi_size": 3082240,
-      "exe_size": 7168250
+      "url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Windows-x64.msi",
+      "msi_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Windows-x64.msi",
+      "exe_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Windows-x64.exe",
+      "zip_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Windows-x64.zip",
+      "sha256": "47bedfea119a4fe9f9e6bce6cdec86466ef6dda3d35fdee09cadd790ef4d823f",
+      "msi_sha256": "65d2be08df4465f8eb025bef7165a1b133e7c5160a8787d2a1598cb1f524e4d2",
+      "exe_sha256": "481088ce902fbf1cc8c956fdf15ac77f9f8453de8f22a3edd0fa9603e6569859",
+      "size": 2922452,
+      "msi_size": 3133440,
+      "exe_size": 7263482
     }
   },
-  "sha256": "3692dc325594b87bf90c8823cbea3effb1aeea0b74ceacd85ad9251d8d8c9130",
-  "message": "Faster real-time Flex AI Live Mode actions with single-turn batching, instant local editing shortcuts, and faster voice detection.",
-  "notes": "Faster real-time Flex AI Live Mode actions with single-turn batching, instant local editing shortcuts, and faster voice detection."
+  "sha256": "5f2e4e5a802e88f358bc52f28cd84ac2d47eb5f257dc4b096f5cad63c37205b5",
+  "message": "Live server-synced app & plug-in catalog plus automatic silent updates that apply cleanly on restart.",
+  "notes": "Live server-synced app & plug-in catalog plus automatic silent updates that apply cleanly on restart."
 }
