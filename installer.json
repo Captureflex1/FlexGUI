@@ -1,67 +1,44 @@
 {
-  "version": "3.0.12",
-  "display": "3.0.12",
+  "version": "3.0.13",
+  "display": "3.0.13",
   "released_at": "2026-12-19",
-  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Mac-Universal.dmg",
+  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.13/Flex-Product-Manager-3.0.13-Mac-Universal.dmg",
   "downloads": {
-    "mac": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Mac-Universal.dmg",
-    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Mac-Universal.dmg",
-    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Mac-Universal.dmg",
-    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Mac-Universal.zip",
-    "windows": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Windows-x64.msi",
-    "win-msi": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Windows-x64.msi",
-    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Windows-x64.exe",
-    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Windows-x64.zip"
+    "mac": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.13/Flex-Product-Manager-3.0.13-Mac-Universal.dmg",
+    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.13/Flex-Product-Manager-3.0.13-Mac-Universal.dmg",
+    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.13/Flex-Product-Manager-3.0.13-Mac-Universal.dmg",
+    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.13/Flex-Product-Manager-3.0.13-Mac-Universal.zip",
+    "windows": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.13/Flex-Product-Manager-3.0.13-Windows-x64.msi",
+    "win-msi": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.13/Flex-Product-Manager-3.0.13-Windows-x64.msi",
+    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.13/Flex-Product-Manager-3.0.13-Windows-x64.exe",
+    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.13/Flex-Product-Manager-3.0.13-Windows-x64.zip"
   },
   "checksums": {
     "mac-arm64": {
-      "sha256": "bbc03f3e33a8350b258cb0f61c553bb7e299ed7a3ada3658b7c59ba6cad4e34b",
-      "size": 11093472
+      "sha256": "23302240e6edc19f9df1238d0dd60529be3887df945b0be16ca69c130513d9f8",
+      "size": 11156724
     },
     "mac-x64": {
-      "sha256": "bbc03f3e33a8350b258cb0f61c553bb7e299ed7a3ada3658b7c59ba6cad4e34b",
-      "size": 11093472
+      "sha256": "23302240e6edc19f9df1238d0dd60529be3887df945b0be16ca69c130513d9f8",
+      "size": 11156724
     },
     "mac-zip": {
-      "sha256": "5f2e4e5a802e88f358bc52f28cd84ac2d47eb5f257dc4b096f5cad63c37205b5",
-      "size": 10123730
+      "sha256": "b82a47fe780b53e239b1f1821842eba7ae7a07c6da8c1ab4215241f25b4ec0f3",
+      "size": 10183549
     },
     "win-msi": {
-      "sha256": "65d2be08df4465f8eb025bef7165a1b133e7c5160a8787d2a1598cb1f524e4d2",
-      "size": 3133440
+      "sha256": "3c87eddc8dc3bb56d717a92f84de1e212f94f993725704bb05e6c957371a3cba",
+      "size": 3193856
     },
     "win": {
-      "sha256": "481088ce902fbf1cc8c956fdf15ac77f9f8453de8f22a3edd0fa9603e6569859",
-      "size": 7263482
+      "sha256": "3f22532d6ac654a347a1c987f5fe7e3c48a8bf7b40566873f571da8a627f28bb",
+      "size": 7409402
     },
     "win-zip": {
-      "sha256": "47bedfea119a4fe9f9e6bce6cdec86466ef6dda3d35fdee09cadd790ef4d823f",
-      "size": 2922452
+      "sha256": "0db26bcd2499a9413185444cc184bc792f42c1afa39d2b4fb4be79b57a1b082a",
+      "size": 2978031
     }
   },
-  "assets": {
-    "mac": {
-      "url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Mac-Universal.dmg",
-      "zip_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Mac-Universal.zip",
-      "sha256": "5f2e4e5a802e88f358bc52f28cd84ac2d47eb5f257dc4b096f5cad63c37205b5",
-      "dmg_sha256": "bbc03f3e33a8350b258cb0f61c553bb7e299ed7a3ada3658b7c59ba6cad4e34b",
-      "size": 10123730,
-      "dmg_size": 11093472
-    },
-    "windows": {
-      "url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Windows-x64.msi",
-      "msi_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Windows-x64.msi",
-      "exe_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Windows-x64.exe",
-      "zip_url": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.12/Flex-Product-Manager-3.0.12-Windows-x64.zip",
-      "sha256": "47bedfea119a4fe9f9e6bce6cdec86466ef6dda3d35fdee09cadd790ef4d823f",
-      "msi_sha256": "65d2be08df4465f8eb025bef7165a1b133e7c5160a8787d2a1598cb1f524e4d2",
-      "exe_sha256": "481088ce902fbf1cc8c956fdf15ac77f9f8453de8f22a3edd0fa9603e6569859",
-      "size": 2922452,
-      "msi_size": 3133440,
-      "exe_size": 7263482
-    }
-  },
-  "sha256": "5f2e4e5a802e88f358bc52f28cd84ac2d47eb5f257dc4b096f5cad63c37205b5",
-  "message": "Live server-synced app & plug-in catalog plus automatic silent updates that apply cleanly on restart.",
-  "notes": "Live server-synced app & plug-in catalog plus automatic silent updates that apply cleanly on restart."
+  "force_update": false,
+  "message": "Complimentary Flex Console 2.0 added for all users on Home, plus silent background auto-updates for Flex Studio 2.2 and native plug-ins."
 }
