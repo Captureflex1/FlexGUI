@@ -1,17 +1,16 @@
 {
-  "version": "3.2.5",
-  "min_version": "3.0.0",
+  "version": "3.2.6",
+  "min_version": "2.2.0",
   "max_versions_behind": 4,
-  "message": "UPDATE v3.2.5 AVAILABLE \u2014 Install via Flex Product Manager",
+  "message": "UPDATE v3.2.6 AVAILABLE — Install via Flex Product Manager",
   "link": "https://www.captureflex.in/update?product=ultimate",
   "cdn_link": "https://www.captureflex.in/update?product=ultimate",
   "delivery": "product-manager-only",
   "force_update": false,
   "changelog": [
-    "Added Premiere Preset Library: auto-detect your installed Premiere Pro custom and third-party presets or import single and multi-preset .prfpset packs",
-    "Added custom preset categories and customizable keyboard shortcuts that apply presets directly to selected clips from the Premiere Pro timeline",
-    "Redesigned Add Quick Effect picker to search Premiere presets, video effects, and audio effects together",
-    "Added extra verification failsafes for Paste Image on Windows Premiere Pro 2026 so clips reliably appear on an open video track",
-    "Improved update recovery after repairing Flex ULTIMATE while Premiere Pro is open"
+    "Redesigned AutoCaptions UI with a spacious full-width look gallery, instant search, expand toggle, and the new Car tab featuring 54 animated caption styles",
+    "Eliminated panel scroll lag across Assets and AutoCaptions with solid black hover-to-preview-only thumbnails",
+    "Added Image to SVG Studio and Relight Studio (55 studio lighting presets + full relit video rendering) inside FX & Advanced Rigs",
+    "Fixed stroke icon rendering across Add Quick Effect and panel buttons (including Refresh and Shortcut icons)"
   ]
 }
