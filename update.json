@@ -1,16 +1,17 @@
 {
-  "version": "9.7.5",
+  "version": "9.7.6",
   "min_version": "8.0.0",
   "max_versions_behind": 4,
-  "message": "UPDATE v9.7.5 AVAILABLE — Install via Flex Product Manager",
+  "message": "UPDATE v9.7.6 AVAILABLE — Install via Flex Product Manager",
   "link": "https://www.captureflex.in/update?product=gui-pro",
   "cdn_link": "https://www.captureflex.in/update?product=gui-pro",
   "delivery": "product-manager-only",
   "force_update": false,
   "changelog": [
-    "Fixed Text Animator presets not applying to selected text layers (including scale and blur animator properties)",
-    "Improved Text Animator feedback when no text layer is selected instead of showing a false success message",
-    "Fixed host engine initialization so all panel tools and expressions load reliably on launch",
-    "General stability and performance improvements"
+    "Added Image to SVG Studio in FX & Advanced Rigs: convert images or AE layers into layered Bezier SVGs with interactive compare wipe, layer recoloring, .SVG download, and 1-click native AE editable Shape Layers import",
+    "Added Relight Studio in FX & Advanced Rigs: 55 studio lighting presets, interactive 3D light stage, multi-light controls, and full frame-by-frame relit video rendering directly onto your timeline",
+    "Redesigned AutoCaptions UI with a spacious full-width look gallery, instant search, expand toggle, solid black hover-only previews, and the new Car tab featuring 54 animated caption styles",
+    "Upgraded SaaS Effects: integrated Interference, Highlighter, Particle Simulator, and Split Screen inside SaaS Effects, added 2-Layer transition mode, and fixed Marker/Playhead trigger controls",
+    "Fixed masked layer anchor alignment, Alt+Click precomp-to-bounds trimming, Storyboard link pasting, and stroke icon rendering"
   ]
 }
