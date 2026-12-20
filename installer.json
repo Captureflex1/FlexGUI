@@ -1,44 +1,44 @@
 {
-  "version": "3.0.14",
-  "display": "3.0.14",
-  "released_at": "2026-12-20",
-  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.14/Flex-Product-Manager-3.0.14-Mac-Universal.dmg",
+  "version": "3.0.15",
+  "display": "3.0.15",
+  "released_at": "2026-12-21",
+  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.15/Flex-Product-Manager-3.0.15-Mac-Universal.dmg",
   "downloads": {
-    "mac": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.14/Flex-Product-Manager-3.0.14-Mac-Universal.dmg",
-    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.14/Flex-Product-Manager-3.0.14-Mac-Universal.dmg",
-    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.14/Flex-Product-Manager-3.0.14-Mac-Universal.dmg",
-    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.14/Flex-Product-Manager-3.0.14-Mac-Universal.zip",
-    "windows": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.14/Flex-Product-Manager-3.0.14-Windows-x64.msi",
-    "win-msi": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.14/Flex-Product-Manager-3.0.14-Windows-x64.msi",
-    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.14/Flex-Product-Manager-3.0.14-Windows-x64.exe",
-    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.14/Flex-Product-Manager-3.0.14-Windows-x64.zip"
+    "mac": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.15/Flex-Product-Manager-3.0.15-Mac-Universal.dmg",
+    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.15/Flex-Product-Manager-3.0.15-Mac-Universal.dmg",
+    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.15/Flex-Product-Manager-3.0.15-Mac-Universal.dmg",
+    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.15/Flex-Product-Manager-3.0.15-Mac-Universal.zip",
+    "windows": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.15/Flex-Product-Manager-3.0.15-Windows-x64.msi",
+    "win-msi": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.15/Flex-Product-Manager-3.0.15-Windows-x64.msi",
+    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.15/Flex-Product-Manager-3.0.15-Windows-x64.exe",
+    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.15/Flex-Product-Manager-3.0.15-Windows-x64.zip"
   },
   "checksums": {
     "mac-arm64": {
-      "sha256": "21edcfa70675b8e8fafd14ed8d5234a599c8525979e666ee9af448b6e00c9547",
-      "size": 11249915
+      "sha256": "66de5c6146fce64efde197e86d62e76106c5aef2cd1fa022cdc3b571456bb91c",
+      "size": 11311895
     },
     "mac-x64": {
-      "sha256": "21edcfa70675b8e8fafd14ed8d5234a599c8525979e666ee9af448b6e00c9547",
-      "size": 11249915
+      "sha256": "66de5c6146fce64efde197e86d62e76106c5aef2cd1fa022cdc3b571456bb91c",
+      "size": 11311895
     },
     "mac-zip": {
-      "sha256": "2b6aec5b5903dc0460a022ec636b0f27ea5fb3ba17641034a7b1a86d74c45000",
-      "size": 10269094
+      "sha256": "d7c0959e297dd9e379dac74251be2c6d879aa131f49c442965cd054b55965239",
+      "size": 10329532
     },
     "win-msi": {
-      "sha256": "8052c8fa9590549894cc000a47b7eaa1b299ab318955a1f4a2e6c53839d105a3",
-      "size": 3281408
+      "sha256": "3b187ba13e3c51990624601e40cf11ba8cd4b73fa51ab8f77f9e5f744466be92",
+      "size": 3344384
     },
     "win": {
-      "sha256": "81b252ed270bbd97318275775d3f916dc5a03a3e7781400e211efb7331070260",
-      "size": 7590138
+      "sha256": "f9ff623ff2c038db9df5b0fe48b6abd371920f14cbdcfb8959f66f06abb37584",
+      "size": 7722746
     },
     "win-zip": {
-      "sha256": "931c1664c1dd16121917a51ff821bc350d884fd9163c18345a3f83489f1b335b",
-      "size": 3057766
+      "sha256": "46818eed0ccf59e2671449d55267e7c743c50f38a47f846065adcd41396be81b",
+      "size": 3113656
     }
   },
   "force_update": false,
-  "message": "Added one-click FFmpeg 6.1.1 and NumPy repair for Audio Studio Stem Separator, automatic Flex Python environment detection, and live health checks in Fix and Add-ons."
+  "message": "Flex Wheel now installs, updates, and uninstalls directly inside Flex Product Manager for After Effects and Premiere Pro on both Mac and Windows \u2014 no manual zip extraction required."
 }
