@@ -1,16 +1,16 @@
 {
-  "version": "3.2.6",
+  "version": "3.2.7",
   "min_version": "2.2.0",
   "max_versions_behind": 4,
-  "message": "UPDATE v3.2.6 AVAILABLE — Install via Flex Product Manager",
+  "message": "UPDATE v3.2.7 AVAILABLE — Install via Flex Product Manager",
   "link": "https://www.captureflex.in/update?product=ultimate",
   "cdn_link": "https://www.captureflex.in/update?product=ultimate",
   "delivery": "product-manager-only",
   "force_update": false,
   "changelog": [
-    "Redesigned AutoCaptions UI with a spacious full-width look gallery, instant search, expand toggle, and the new Car tab featuring 54 animated caption styles",
-    "Eliminated panel scroll lag across Assets and AutoCaptions with solid black hover-to-preview-only thumbnails",
-    "Added Image to SVG Studio and Relight Studio (55 studio lighting presets + full relit video rendering) inside FX & Advanced Rigs",
-    "Fixed stroke icon rendering across Add Quick Effect and panel buttons (including Refresh and Shortcut icons)"
+    "AI Assistant Own API Keys (BYOK) & ChatGPT (Codex): use your own OpenAI, Claude, Gemini, or OpenRouter/Ollama API keys directly in AI Assistant (0 Flex credits, full Premiere Pro tools), or sign in with your OpenAI / ChatGPT account directly from AI Agents and AI Assistant",
+    "Unlocked Doomsday theme permanently in Settings > Panel Theme and added a live Search themes bar with franchise/name filtering, accent color swatches, and keyboard navigation",
+    "Upgraded Relight Studio with an aspect-ratio reactive layout (9:16 portrait side-by-side preview + 3D light rig, landscape/wide cinema modes), 3D lookdev sphere light probes, and Grab Frame to import the active timeline playhead frame straight into preview",
+    "Major Image to SVG Studio v2 upgrade: CIE L*a*b* color quantization + cubic Bezier contour fitting for dramatically sharper, crack-free vectors, plus a clean unified preview/compare UI with Trace, Layers, and Engine tabs"
   ]
 }
