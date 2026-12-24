@@ -1,17 +1,17 @@
 {
-  "version": "9.7.7",
+  "version": "9.7.8",
   "min_version": "8.0.0",
   "max_versions_behind": 4,
-  "message": "UPDATE v9.7.7 AVAILABLE — Install via Flex Product Manager",
+  "message": "UPDATE v9.7.8 AVAILABLE — Install via Flex Product Manager",
   "link": "https://www.captureflex.in/update?product=gui-pro",
   "cdn_link": "https://www.captureflex.in/update?product=gui-pro",
   "delivery": "product-manager-only",
   "force_update": false,
   "changelog": [
-    "AI Assistant Own API Keys (BYOK) & ChatGPT (Codex): plug in your own OpenAI, Claude, Gemini, or OpenRouter/Ollama API keys directly in AI Assistant (0 Flex credits, full After Effects tools), or sign in with your OpenAI / ChatGPT account directly from AI Agents and AI Assistant",
-    "Unlocked Doomsday theme permanently in Settings > Panel Theme and added a live Search themes bar with franchise/name filtering, accent color swatches, and keyboard navigation",
-    "Upgraded Relight Studio with an aspect-ratio reactive layout (9:16 portrait side-by-side preview + 3D light rig, landscape/wide cinema modes), 3D lookdev sphere light probes, and Grab Frame to import the active timeline playhead frame straight into preview",
-    "Major Image to SVG Studio v2 upgrade: CIE L*a*b* color quantization + cubic Bezier contour fitting for dramatically sharper, crack-free vectors, plus a clean unified preview/compare UI with Trace, Layers, and Engine tabs",
-    "Fixed Templates 2.0 and PROX Templates camera tilt and text alignment issues across all 77 templates, centering the 3D camera straight-on and resetting inherited AE Character/Paragraph overrides"
+    "AutoCaptions Redesign: refined OLED obsidian dark surfaces paired with Flex's native typography, calm segmented controls, improved contrast across themes, and cleaner bottom dock alignment",
+    "New Panel Theme — Snowday (Holiday): cozy winter snowfall with a frosted snowbank, 6-branch snowflake click bursts, and an interactive Build-a-Snowman mini-game perched above the footer (searchable in Settings > Panel Theme)",
+    "Split Screen v1.2.0: improved multi-clip aspect-ratio preview, Stack and Side split icons, and expanded Scale slider range (50% to 300%) for vertical and widescreen layouts",
+    "Audio Studio v1.2.3: improved clip media handling and export compatibility for complex timeline compositions and stems",
+    "Live YouTube Stream Section Downloads: download exact time ranges directly from live YouTube streams (including behind-live timestamps like -5:00 to live) via Flex Downloader v2.3.1+ or the built-in panel fallback"
   ]
 }
