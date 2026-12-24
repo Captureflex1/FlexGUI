@@ -1,16 +1,17 @@
 {
-  "version": "3.2.7",
+  "version": "3.2.8",
   "min_version": "2.2.0",
   "max_versions_behind": 4,
-  "message": "UPDATE v3.2.7 AVAILABLE — Install via Flex Product Manager",
+  "message": "UPDATE v3.2.8 AVAILABLE — Install via Flex Product Manager",
   "link": "https://www.captureflex.in/update?product=ultimate",
   "cdn_link": "https://www.captureflex.in/update?product=ultimate",
   "delivery": "product-manager-only",
   "force_update": false,
   "changelog": [
-    "AI Assistant Own API Keys (BYOK) & ChatGPT (Codex): use your own OpenAI, Claude, Gemini, or OpenRouter/Ollama API keys directly in AI Assistant (0 Flex credits, full Premiere Pro tools), or sign in with your OpenAI / ChatGPT account directly from AI Agents and AI Assistant",
-    "Unlocked Doomsday theme permanently in Settings > Panel Theme and added a live Search themes bar with franchise/name filtering, accent color swatches, and keyboard navigation",
-    "Upgraded Relight Studio with an aspect-ratio reactive layout (9:16 portrait side-by-side preview + 3D light rig, landscape/wide cinema modes), 3D lookdev sphere light probes, and Grab Frame to import the active timeline playhead frame straight into preview",
-    "Major Image to SVG Studio v2 upgrade: CIE L*a*b* color quantization + cubic Bezier contour fitting for dramatically sharper, crack-free vectors, plus a clean unified preview/compare UI with Trace, Layers, and Engine tabs"
+    "Split Screen v1.2.0 Premiere Pro Fix: resolved multi-clip layout bugs on 1080x1920 vertical and widescreen sequences for both images and videos — fixed clip ID collision, Premiere Pro 25/26 Crop attachment, automatic real media and EXIF dimension detection, sub-pixel positioning, Anchor Point centering, Uniform Scale, and clean Reset restoration",
+    "Audio Studio v1.2.3 Dynamic Link & Nested Sequence Support: Audio Studio Clean Up, Voice Enhance, Presets, Preview, Extract, and Stems now work seamlessly on After Effects Dynamic Link (.aep) clips, Nested Sequences, and Multicam clips via automatic Premiere WAV export",
+    "AutoCaptions Redesign: refined OLED obsidian dark surfaces paired with Flex's native typography, calm segmented controls, and improved contrast across themes",
+    "New Panel Theme — Snowday (Holiday): cozy winter snowfall with a frosted snowbank, 6-branch snowflake click bursts, and an interactive Build-a-Snowman mini-game perched above the footer (searchable in Settings > Panel Theme)",
+    "Live YouTube Stream Section Downloads: download exact time ranges directly from live YouTube streams (including behind-live timestamps like -5:00 to live) via Flex Downloader v2.3.1+ or the built-in panel fallback"
   ]
 }
