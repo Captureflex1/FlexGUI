@@ -1,44 +1,44 @@
 {
-  "version": "3.0.16",
-  "display": "3.0.16",
-  "released_at": "2026-12-25",
-  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.16/Flex-Product-Manager-3.0.16-Mac-Universal.dmg",
+  "version": "3.0.17",
+  "display": "3.0.17",
+  "released_at": "2026-12-28",
+  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.17/Flex-Product-Manager-3.0.17-Mac-Universal.dmg",
   "downloads": {
-    "mac": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.16/Flex-Product-Manager-3.0.16-Mac-Universal.dmg",
-    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.16/Flex-Product-Manager-3.0.16-Mac-Universal.dmg",
-    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.16/Flex-Product-Manager-3.0.16-Mac-Universal.dmg",
-    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.16/Flex-Product-Manager-3.0.16-Mac-Universal.zip",
-    "windows": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.16/Flex-Product-Manager-3.0.16-Windows-x64.msi",
-    "win-msi": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.16/Flex-Product-Manager-3.0.16-Windows-x64.msi",
-    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.16/Flex-Product-Manager-3.0.16-Windows-x64.exe",
-    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.16/Flex-Product-Manager-3.0.16-Windows-x64.zip"
+    "mac": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.17/Flex-Product-Manager-3.0.17-Mac-Universal.dmg",
+    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.17/Flex-Product-Manager-3.0.17-Mac-Universal.dmg",
+    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.17/Flex-Product-Manager-3.0.17-Mac-Universal.dmg",
+    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.17/Flex-Product-Manager-3.0.17-Mac-Universal.zip",
+    "windows": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.17/Flex-Product-Manager-3.0.17-Windows-x64.msi",
+    "win-msi": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.17/Flex-Product-Manager-3.0.17-Windows-x64.msi",
+    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.17/Flex-Product-Manager-3.0.17-Windows-x64.exe",
+    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.17/Flex-Product-Manager-3.0.17-Windows-x64.zip"
   },
   "checksums": {
     "mac-arm64": {
-      "sha256": "e21a44cd1198ee3105db5d167217e8a315ec54dbb439a3514f6893a17aa3432d",
-      "size": 11331820
+      "sha256": "0fae887cd02f57564d7e19f9bca3b7620f0e169278369591aba5d2e4f1fd964d",
+      "size": 11695823
     },
     "mac-x64": {
-      "sha256": "e21a44cd1198ee3105db5d167217e8a315ec54dbb439a3514f6893a17aa3432d",
-      "size": 11331820
+      "sha256": "0fae887cd02f57564d7e19f9bca3b7620f0e169278369591aba5d2e4f1fd964d",
+      "size": 11695823
     },
     "mac-zip": {
-      "sha256": "dfa59efdebe1752adeee685049c0a4364c7adfcc2caadf6994dfa80564df7bfc",
-      "size": 10342873
+      "sha256": "43d87220c1305a46e0ac4f0727b7882cba214358ebdb229b0862463bd2d05d02",
+      "size": 10686125
     },
     "win-msi": {
-      "sha256": "46c3c9a4d7af3c18b9cdd2c3607208852bbc685e2f1c474914b81f5f20960fe7",
-      "size": 3360768
+      "sha256": "a4d1e925c8a1a20abc4ad2722db2c6d564337cf61910df23387748a3f83c026b",
+      "size": 3501056
     },
     "win": {
-      "sha256": "b2bbe776cc468a8b057d0af9c6cf902dc8267cc62b03b0e25c905d43b46fa4e9",
-      "size": 7756538
+      "sha256": "99e00fd3bdf3dfd5aca42c6de83fd5bc025df008bbb380e226eaa07106031b62",
+      "size": 8045306
     },
     "win-zip": {
-      "sha256": "4585a654b4ccb3bbaefb0e88679899543277c1a215a9eb53d1f0c1d522546ad7",
-      "size": 3131447
+      "sha256": "67aadbbf1f6e9a001c97421a7ca2442dabaab66d2d01d70f9fbc41c715af3625",
+      "size": 3259414
     }
   },
   "force_update": false,
-  "message": "Fixed Flex Nemitrix one-click activation on both Mac and Windows (no reinstall required) with live activation status on Home and Add-ons."
+  "message": "Split Free Plugins and Resources into dedicated tabs for clearer navigation and improved catalog refresh."
 }
