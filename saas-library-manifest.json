@@ -24,7 +24,8 @@
       "zip": "ai-saas-product-promo.zip",
       "zipBytes": 63218912,
       "sha256": "534b2578f3134a85dc0bf94d33ada1233749deb8b060c3639cdc88f21215bf44",
-      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/ai-saas-product-promo.zip"
+      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/ai-saas-product-promo.zip",
+      "mainComp": "[AIPromo] Main"
     },
     {
       "id": "dynamic-saas-promo",
@@ -38,7 +39,8 @@
       "zip": "dynamic-saas-promo.zip",
       "zipBytes": 262058,
       "sha256": "1e7f11a6ab304672a933cde94be9a11fa7113ec823aeb1d2f39f990bd2d75bac",
-      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/dynamic-saas-promo.zip"
+      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/dynamic-saas-promo.zip",
+      "mainComp": "[DynPromo] Main"
     },
     {
       "id": "modern-saas-product-promo",
@@ -52,7 +54,8 @@
       "zip": "modern-saas-product-promo.zip",
       "zipBytes": 76620847,
       "sha256": "1d83bb56b90cc3e6a5fab0176c191b05266b868e3173ebc691db64cb320cdbf6",
-      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/modern-saas-product-promo.zip"
+      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/modern-saas-product-promo.zip",
+      "mainComp": "Final Saas"
     },
     {
       "id": "saas-product-promo-aurora",
@@ -66,7 +69,8 @@
       "zip": "saas-product-promo-aurora.zip",
       "zipBytes": 1026775,
       "sha256": "3dc3d80d8eaa7efd7191c86d4052c5ade8f842210d7b9c1c4565feb8cfe4e6a2",
-      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/saas-product-promo-aurora.zip"
+      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/saas-product-promo-aurora.zip",
+      "mainComp": "Render Comp"
     },
     {
       "id": "saas-product-promo-flow",
@@ -80,7 +84,8 @@
       "zip": "saas-product-promo-flow.zip",
       "zipBytes": 25909734,
       "sha256": "06d70560e309f7fb2422a7e2dde61c36978eac29f52d5cc29a19727246e5c92e",
-      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/saas-product-promo-flow.zip"
+      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/saas-product-promo-flow.zip",
+      "mainComp": "Render"
     },
     {
       "id": "saas-product-promo-glass",
@@ -94,7 +99,8 @@
       "zip": "saas-product-promo-glass.zip",
       "zipBytes": 127382990,
       "sha256": "bf5ca34978cc84e6d554479d67e9bba8d293a27c2ae7dbb8cc873ff8e9cfb199",
-      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/saas-product-promo-glass.zip"
+      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/saas-product-promo-glass.zip",
+      "mainComp": "Render Comp"
     },
     {
       "id": "saas-product-promo-kinetic",
@@ -108,7 +114,8 @@
       "zip": "saas-product-promo-kinetic.zip",
       "zipBytes": 71956887,
       "sha256": "210d6ca5957334a1fe5feba926e99ba8564dcc6688932cf4b2f06178b35a861a",
-      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/saas-product-promo-kinetic.zip"
+      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/saas-product-promo-kinetic.zip",
+      "mainComp": "Final Comp"
     },
     {
       "id": "saas-website-promo",
@@ -122,7 +129,8 @@
       "zip": "saas-website-promo.zip",
       "zipBytes": 551999,
       "sha256": "e08849f5484200ac255cca1284e3eeb4dae4723f7b466144d06301c86899c096",
-      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/saas-website-promo.zip"
+      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/saas-website-promo.zip",
+      "mainComp": "Final Render"
     },
     {
       "id": "modern-saas-text-animation",
@@ -136,7 +144,8 @@
       "zip": "modern-saas-text-animation.zip",
       "zipBytes": 405193,
       "sha256": "93baa7b2c82f4c04874bfba0fc247312b8a781423a2241cd6840134dac2f622b",
-      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/modern-saas-text-animation.zip"
+      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/modern-saas-text-animation.zip",
+      "mainComp": "Render"
     },
     {
       "id": "saas-text-animation",
@@ -150,7 +159,8 @@
       "zip": "saas-text-animation.zip",
       "zipBytes": 10857832,
       "sha256": "8c690667574dbebd84f32bf1bd252cda9fa8dfe69086894d7aec9153e137258e",
-      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/saas-text-animation.zip"
+      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/saas-text-animation.zip",
+      "mainComp": "Final Text Animation"
     },
     {
       "id": "saas-text-intro",
@@ -164,7 +174,8 @@
       "zip": "saas-text-intro.zip",
       "zipBytes": 176246396,
       "sha256": "9f0fef4054a9f2af41a4469f4d93648341156e28a99ca725469838ee6c465129",
-      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/saas-text-intro.zip"
+      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/saas-text-intro.zip",
+      "mainComp": "Final Comp - Render Here"
     },
     {
       "id": "saas-text-presets",
@@ -178,7 +189,8 @@
       "zip": "saas-text-presets.zip",
       "zipBytes": 126681,
       "sha256": "fd2a137d98afb78559a6d2978c878aaebc1aec8950771cff6df1116ef9efec59",
-      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/saas-text-presets.zip"
+      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/saas-text-presets.zip",
+      "mainComp": "Final Comp"
     },
     {
       "id": "saas-typography-intro",
@@ -192,7 +204,8 @@
       "zip": "saas-typography-intro.zip",
       "zipBytes": 1398472,
       "sha256": "b262e2f2257ae38727540a3885bb78bb6c55b98c5486cb8f2ecab1ad4026b9b8",
-      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/saas-typography-intro.zip"
+      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/saas-typography-intro.zip",
+      "mainComp": "SaaS Typography Intro"
     },
     {
       "id": "text-animation",
@@ -206,7 +219,8 @@
       "zip": "text-animation.zip",
       "zipBytes": 199523,
       "sha256": "813b4de8abead519b3d64118836f3a0b69321dc1416a6feab7ed3738f39adcda",
-      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/text-animation.zip"
+      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/text-animation.zip",
+      "mainComp": "Render 2"
     },
     {
       "id": "mobile-notification",
@@ -220,7 +234,8 @@
       "zip": "mobile-notification.zip",
       "zipBytes": 976468,
       "sha256": "9282f4427ed0ddd173a25db900acf07c195236e5e83e4be0027728c07987f5b3",
-      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/mobile-notification.zip"
+      "url": "https://github.com/Captureflex1/FlexGUI/releases/download/saas-library-v1/mobile-notification.zip",
+      "mainComp": "Mobile Notification - Final"
     }
   ]
 }
