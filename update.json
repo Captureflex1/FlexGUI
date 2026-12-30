@@ -1,17 +1,18 @@
 {
-  "version": "9.7.8",
+  "version": "9.7.9",
   "min_version": "8.0.0",
   "max_versions_behind": 4,
-  "message": "UPDATE v9.7.8 AVAILABLE — Install via Flex Product Manager",
+  "message": "UPDATE v9.7.9 AVAILABLE — Install via Flex Product Manager",
   "link": "https://www.captureflex.in/update?product=gui-pro",
   "cdn_link": "https://www.captureflex.in/update?product=gui-pro",
   "delivery": "product-manager-only",
   "force_update": false,
   "changelog": [
-    "AutoCaptions Redesign: refined OLED obsidian dark surfaces paired with Flex's native typography, calm segmented controls, improved contrast across themes, and cleaner bottom dock alignment",
-    "New Panel Theme — Snowday (Holiday): cozy winter snowfall with a frosted snowbank, 6-branch snowflake click bursts, and an interactive Build-a-Snowman mini-game perched above the footer (searchable in Settings > Panel Theme)",
-    "Split Screen v1.2.0: improved multi-clip aspect-ratio preview, Stack and Side split icons, and expanded Scale slider range (50% to 300%) for vertical and widescreen layouts",
-    "Audio Studio v1.2.3: improved clip media handling and export compatibility for complex timeline compositions and stems",
-    "Live YouTube Stream Section Downloads: download exact time ranges directly from live YouTube streams (including behind-live timestamps like -5:00 to live) via Flex Downloader v2.3.1+ or the built-in panel fallback"
+    "SaaS Projects Library inside SAAS EFFECTS: browse 15 ready-to-edit SaaS motion templates in the new Projects tab with hover video previews, smart download management, Fit-to-Comp scaling, and instant drag-and-drop straight to your playhead with zero expression errors",
+    "Flex Liquid Glass v2.1 Studio: redesigned dark optical studio with 12 glass styles (Liquid Glass, Frosted Satin, Fluted Reeded, Hammered, Water Ripples, Rain Droplets, Brushed Glass, Prismatic Facets, Ribbed Waves, Smoked Obsidian, Iridescent Soap Film, and Diamond Cut), Apply to New Layer / Selected Shape / Track to Shape, and instant live-update controls (update Flex Liquid Glass v2.1 in Flex Product Manager)",
+    "Smart Shape Layer Timing: creating any shape from the Shapes tab while a layer is selected now automatically trims the new shape to match your selected layer's In and Out points (or full composition when nothing is selected)",
+    "Flex Ejected Tab Slot Control: right-click any tab and choose Assign to Flex Ejected 1–5 so you decide exactly which popped-out panel hosts each tool",
+    "Custom Drive Storage for Assets, SFX & SaaS Projects: move your library folder to any external or secondary drive (such as D:\\ or E:\\) directly from the Storage button — shared seamlessly with Flex ULTIMATE and Flex Product Manager",
+    "YouTube Multi-Audio Language Selector: pick your preferred dub or original audio track before downloading multi-language YouTube videos"
   ]
 }
