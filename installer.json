@@ -1,44 +1,44 @@
 {
-  "version": "3.0.18",
-  "display": "3.0.18",
-  "released_at": "2026-12-30",
-  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.18/Flex-Product-Manager-3.0.18-Mac-Universal.dmg",
+  "version": "3.0.19",
+  "display": "3.0.19",
+  "released_at": "2027-01-01",
+  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.19/Flex-Product-Manager-3.0.19-Mac-Universal.dmg",
   "downloads": {
-    "mac": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.18/Flex-Product-Manager-3.0.18-Mac-Universal.dmg",
-    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.18/Flex-Product-Manager-3.0.18-Mac-Universal.dmg",
-    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.18/Flex-Product-Manager-3.0.18-Mac-Universal.dmg",
-    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.18/Flex-Product-Manager-3.0.18-Mac-Universal.zip",
-    "windows": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.18/Flex-Product-Manager-3.0.18-Windows-x64.msi",
-    "win-msi": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.18/Flex-Product-Manager-3.0.18-Windows-x64.msi",
-    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.18/Flex-Product-Manager-3.0.18-Windows-x64.exe",
-    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.18/Flex-Product-Manager-3.0.18-Windows-x64.zip"
+    "mac": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.19/Flex-Product-Manager-3.0.19-Mac-Universal.dmg",
+    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.19/Flex-Product-Manager-3.0.19-Mac-Universal.dmg",
+    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.19/Flex-Product-Manager-3.0.19-Mac-Universal.dmg",
+    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.19/Flex-Product-Manager-3.0.19-Mac-Universal.zip",
+    "windows": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.19/Flex-Product-Manager-3.0.19-Windows-x64.msi",
+    "win-msi": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.19/Flex-Product-Manager-3.0.19-Windows-x64.msi",
+    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.19/Flex-Product-Manager-3.0.19-Windows-x64.exe",
+    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.19/Flex-Product-Manager-3.0.19-Windows-x64.zip"
   },
   "checksums": {
     "mac-arm64": {
-      "sha256": "11fb721a9b7d7fa81342e6f77e8dd5e63fae46bc2a4cd85b1ec2ee5b92b69147",
-      "size": 11998596
+      "sha256": "00b6e2414310d36652f29804f60b41f4fd878df9ad52abac4a752ebef3ddcc6f",
+      "size": 12122425
     },
     "mac-x64": {
-      "sha256": "11fb721a9b7d7fa81342e6f77e8dd5e63fae46bc2a4cd85b1ec2ee5b92b69147",
-      "size": 11998596
+      "sha256": "00b6e2414310d36652f29804f60b41f4fd878df9ad52abac4a752ebef3ddcc6f",
+      "size": 12122425
     },
     "mac-zip": {
-      "sha256": "a9159b453fc968f69e9799f5ab14042cdd7f00d2f5c69a249af2fe3c4b2b9b8e",
-      "size": 10962774
+      "sha256": "7585aaf73d54d876a59c6675cbdb20876d05497873c953dba45ff4956d9f20f1",
+      "size": 11079396
     },
     "win-msi": {
-      "sha256": "7e95c649d55428a095980fb757efb66a44d257ad712bdeafc03312d6fe62cdb0",
-      "size": 3725312
+      "sha256": "e101bd5d7a41e75a2a9de2c2c2dfab0305484b1bc1446a0d6e18ca55fc6219b7",
+      "size": 3844096
     },
     "win": {
-      "sha256": "ef17b4022d9ead72861c6a0e0306035eccfd659eb962b71d6b5fd095f9ef836a",
-      "size": 8493818
+      "sha256": "e4255e4c5005605ef4f5c9725afd8e563eefb3f7d9c86ea764203d01868eb4ed",
+      "size": 8770298
     },
     "win-zip": {
-      "sha256": "8b05584120004f1771da71d07a7b9a120af5fcc022ad17047bd4a85d93e29544",
-      "size": 3468548
+      "sha256": "3a9ddedcde5c93300d76845e577ff690ea0b3f94d67afc20587deb2f0f4d3fdd",
+      "size": 3565435
     }
   },
   "force_update": false,
-  "message": "New Assets Studio tab with instant hover-to-preview video scrubbing, live SFX waveforms, one-click Download All per tab, custom drive transfer synced directly with Flex GUI Pro & Flex ULTIMATE (including SaaS Projects), Community Asset uploads, and Flex Liquid Glass v2.1.0 (12 optical glass styles)."
+  "message": "Automatic isolated Flex Python 3.11.18 setup (eliminates Apple CLT 3.9 & system pip/RECORD crashes), full user/system NumPy repair with strict ABI constraints for Stem Separator, Auto Captions & Background Remover, Flex Disk Analyzer v2.0.0 catalog fallback, and Owner Asset Review file inspector."
 }
