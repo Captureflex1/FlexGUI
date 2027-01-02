@@ -1,8 +1,8 @@
 {
-  "id": "flex_ultimate_announcement_v3_2_1",
-  "title": "3.2.1",
-  "message": "**FLEX ULTIMATE V3.2.1 IS LIVE! (PREMIERE PRO)**\n\nImportant Windows installation and startup fixes.\n\n**What's Fixed in 3.2.1**\n* **Windows Compatibility:** Fixed an issue on Windows where Premiere Pro could show a lock error after installing or updating.\n* **General Stability:** Smoother startup and reliability improvements.",
+  "id": "flex_ultimate_announcement_v3_3_1",
+  "title": "3.3.1",
+  "message": "🚀 FLEX ULTIMATE v3.3.1 IS LIVE!\n\nA huge Premiere Pro update bringing offline regional Roman Script captions, faster image pasting, and unified AI provider sign-in.\n\n1. What's New in 3.3.1\nOffline Tenglish & 10+ Indian Languages (0 Credits): AutoCaptions now unlocks the Roman Script toggle for Telugu (Tenglish), Tamil (Tanglish), Kannada (Kanglish), Malayalam (Manglish), Bengali (Benglish), Gujarati, Punjabi, Marathi, Nepali, and Odia across SraVaani 1.0, IndicConformer, local Whisper, and cloud engines — converting both SRT and Animated Captions completely offline at 0 credits.\nRight-Click Paste Image Anywhere: Paste clipboard images straight onto your Premiere Pro timeline from the top of the global right-click menu anywhere in the panel.\nUnified AI Browser Sign-In & Providers: Added Meta Muse Code and Google Gemini CLI runners plus Meta AI Own API Key support, unified browser sign-in across Google, Meta, Claude, ChatGPT, and Antigravity, and zero-admin Windows installs.\n\n🛠️ Fixes & Improvements\nAutoCaptions Cloud Auth: Improved Flex AI license detection for cloud transcription.\nLocation Preferences: Saved location preferences permanently so the prompt never repeats.\n\n➕ Recent Highlights (3.2.6 – 3.3.0)\nDocumentary Studio (100 3D Effects): 50 Document Highlight + 50 Data Chart effects with smooth customizable 3D camera motion and a visual Motion Graph Editor.\nRelight Studio v2.0 & Image to SVG Studio: Local AI Normal and Depth relighting with timeline frame grab plus crisp vector SVG tracing.\nAutoCaptions OLED Redesign, Split Screen & Audio Studio: Sleek obsidian UI, 54 Car caption styles, Nest Saver drag-and-drop, Dynamic Link (.aep) Audio Studio support, custom drive storage, and Snowday & Doomsday themes.",
   "btnText": "Get Product Manager",
   "btnLink": "https://www.captureflex.in/update?product=ultimate",
-  "versionBelow": "3.2.1"
+  "versionBelow": "3.3.1"
 }
