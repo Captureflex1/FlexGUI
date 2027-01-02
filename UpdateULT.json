@@ -1,16 +1,16 @@
 {
-  "version": "3.3.0",
+  "version": "3.3.1",
   "min_version": "2.2.0",
   "max_versions_behind": 4,
-  "message": "UPDATE v3.3.0 AVAILABLE — Install via Flex Product Manager",
+  "message": "UPDATE v3.3.1 AVAILABLE — Install via Flex Product Manager",
   "link": "https://www.captureflex.in/update?product=ultimate",
   "cdn_link": "https://www.captureflex.in/update?product=ultimate",
   "delivery": "product-manager-only",
   "force_update": false,
   "changelog": [
-    "Documentary Studio (100 3D Effects): new dedicated 3D motion-graphics studio at the top of FX & Adv Rigs with 50 Document Highlight looks (multi-page 3D stacks, click-to-mark words, 9 animated highlight/stamp/redact styles) and 50 3D Data Chart presets (live CSV/Sheets paste, 3D bar races, extruded relief maps, gauges, timelines, and more) with a visual Motion Graph Editor, custom timing tracks, optical DOF bokeh, motion blur, and 1-click export straight to your Premiere Pro playhead",
-    "Relight Studio v2.0 (AI Normal & Depth Maps): generate AI 3D surface normal and depth maps for 2D artwork, portraits, and video clips with instant Relit / Normal / Depth / Original preview modes and AI normal-mapped MP4 relighting",
-    "Nest Saver Drag & Drop to Playhead: drag saved Nest cards directly onto your Premiere Pro timeline or the bottom Playhead Drop Dock to place them straight at the playhead",
-    "Flex AI Account Linking Fix: resolved the 'Not linked on this machine' error so Flex AI chat, image tools, and credit sync work seamlessly with Ultimate, Combo, and Owner licenses"
+    "Offline Roman Script for Telugu (Tenglish) & 10+ Indian Languages (0 Credits): AutoCaptions now unlocks the Roman Script toggle for Telugu (Tenglish), Tamil (Tanglish), Kannada (Kanglish), Malayalam (Manglish), Bengali (Benglish), Gujarati, Punjabi, Marathi, Nepali, and Odia with SraVaani 1.0, IndicConformer, local Whisper, and cloud engines — converting both SRT and word-by-word Animated Captions completely offline at 0 credits",
+    "Right-Click Paste Image Anywhere: added Paste Image to the top of the global right-click menu so you can paste clipboard images straight onto your Premiere Pro timeline from anywhere in the panel",
+    "Unified Browser Sign-In (Google Gemini CLI, Meta Muse Code, Claude, ChatGPT & Antigravity) + Windows Zero-Admin Installs: added full Meta Muse Code and Google Gemini CLI runners plus Meta AI Own API Key support, unified browser sign-in across all 5 AI providers, and eliminated Windows admin-privilege CLI install errors",
+    "AutoCaptions Cloud Auth & Location Preference Fixes: improved Flex AI license detection for cloud transcription and saved location preferences permanently so the prompt never repeats"
   ]
 }
