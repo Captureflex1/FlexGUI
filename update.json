@@ -1,18 +1,17 @@
 {
-  "version": "9.8.0",
+  "version": "9.8.1",
   "min_version": "8.0.0",
   "max_versions_behind": 4,
-  "message": "UPDATE v9.8.0 AVAILABLE — Install via Flex Product Manager",
+  "message": "UPDATE v9.8.1 AVAILABLE — Install via Flex Product Manager",
   "link": "https://www.captureflex.in/update?product=gui-pro",
   "cdn_link": "https://www.captureflex.in/update?product=gui-pro",
   "delivery": "product-manager-only",
   "force_update": false,
   "changelog": [
-    "Relight Studio v2.0 (AI Normal & Depth Maps + Live AE 3D Lights): generate AI 3D surface normal and depth maps for 2D drawings, anime, and video clips in one click, then build a real-time After Effects 3D light rig where you can drag lights directly around the Comp Viewer, preview Relit / Normal / Depth / Original modes, or export normal maps for 3D apps",
-    "Grid Liner (New Panel under Orb Generator): build live kinetic grids and bento layouts with draggable grid lines, 12 intersection marker shapes, multi-step motion sequencing with 4 easing feels, Trim Paths draw-in/out, and live cell binding (Fill, Fit with 9-point alignment, and Stretch)",
-    "Orbit Cards inside Orb Generator: new 0-keyframe circular and live editable path photo/video card rig (Selected Path, Infinity Loop, S-Curve, Arc, Pill) with automatic hero Z-depth sorting, live rounded corners, canvas presets, and a 16-card editorial demo — while keeping the classic Generator and 3D Carousel tabs untouched",
-    "Comp Saver Drag & Drop to Playhead: drag saved comps, assets, and FFX presets straight onto your After Effects timeline or the bottom Playhead Drop Dock to place them directly at the playhead",
-    "Faster Liquid Glass 2.1 & FX Row Reorder: eliminated After Effects UI stalls when opening or applying Liquid Glass 2.1, and moved Image to SVG and Relight Studio cleanly below Glass Morph",
-    "3D Smart Null & Flex AI Linking Fixes: clicking Null Object with any 3D layer, native 3D model, parametric 3D mesh, camera, or light selected now automatically creates a 3D Null, and Flex AI now links reliably with Pro, Combo, and Owner licenses"
+    "Offline Roman Script for Telugu (Tenglish) & 10+ Indian Languages (0 Credits): AutoCaptions now unlocks the Roman Script toggle for Telugu (Tenglish), Tamil (Tanglish), Kannada (Kanglish), Malayalam (Manglish), Bengali (Benglish), Gujarati, Punjabi, Marathi, Nepali, and Odia across local engines (SraVaani 1.0, IndicConformer, Whisper) and cloud transcription — converting both SRT and Animated Captions completely offline with zero credits",
+    "Grid Liner v4 (Live Selected-Layer Edge Tracking & Zones): selecting any layer automatically tracks its edges live on every frame across Position, Scale, Rotation, Masks, and Parents, with Extend Lines (Box / Extend / To Edges), Keep Subject Clear, straight-line animation precision, and the new Zones tab for live Track Matte and bento card regions",
+    "Right-Click Paste Image Anywhere: added Paste Image to the top of the global right-click menu so you can paste clipboard images or SVGs straight into your comp from anywhere in the panel",
+    "Unified Browser Sign-In (Google Gemini CLI, Meta Muse Code, Claude, ChatGPT & Antigravity) + Windows Zero-Admin Installs: added full Meta Muse Code and Google Gemini CLI runners plus Meta AI Own API Key support, unified browser sign-in across all 5 AI providers, and eliminated Windows admin-privilege CLI install errors",
+    "AutoCaptions Cloud Auth & Location Preference Fixes: improved Flex AI license detection for cloud transcription and saved location preferences permanently so the prompt never repeats"
   ]
 }
