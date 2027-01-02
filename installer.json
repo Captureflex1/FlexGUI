@@ -1,44 +1,44 @@
 {
-  "version": "3.0.20",
-  "display": "3.0.20",
+  "version": "3.0.21",
+  "display": "3.0.21",
   "released_at": "2027-01-02",
-  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.20/Flex-Product-Manager-3.0.20-Mac-Universal.dmg",
+  "zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.21/Flex-Product-Manager-3.0.21-Mac-Universal.dmg",
   "downloads": {
-    "mac": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.20/Flex-Product-Manager-3.0.20-Mac-Universal.dmg",
-    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.20/Flex-Product-Manager-3.0.20-Mac-Universal.dmg",
-    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.20/Flex-Product-Manager-3.0.20-Mac-Universal.dmg",
-    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.20/Flex-Product-Manager-3.0.20-Mac-Universal.zip",
-    "windows": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.20/Flex-Product-Manager-3.0.20-Windows-x64.msi",
-    "win-msi": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.20/Flex-Product-Manager-3.0.20-Windows-x64.msi",
-    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.20/Flex-Product-Manager-3.0.20-Windows-x64.exe",
-    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.20/Flex-Product-Manager-3.0.20-Windows-x64.zip"
+    "mac": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.21/Flex-Product-Manager-3.0.21-Mac-Universal.dmg",
+    "mac-arm64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.21/Flex-Product-Manager-3.0.21-Mac-Universal.dmg",
+    "mac-x64": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.21/Flex-Product-Manager-3.0.21-Mac-Universal.dmg",
+    "mac-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.21/Flex-Product-Manager-3.0.21-Mac-Universal.zip",
+    "windows": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.21/Flex-Product-Manager-3.0.21-Windows-x64.exe",
+    "win-msi": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.21/Flex-Product-Manager-3.0.21-Windows-x64.msi",
+    "win": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.21/Flex-Product-Manager-3.0.21-Windows-x64.exe",
+    "win-zip": "https://flex-downloads.captureflex-in.workers.dev/flex-product-manager/3.0.21/Flex-Product-Manager-3.0.21-Windows-x64.zip"
   },
   "checksums": {
     "mac-arm64": {
-      "sha256": "072e03311bd60c8a3974376386fdc737dc14e87aef80f2544068245d5a549ab6",
-      "size": 12133344
+      "sha256": "e858ac88aab72a78da299d5928b306b3d4ccf520f5782f3649776ffd820556b7",
+      "size": 12133882
     },
     "mac-x64": {
-      "sha256": "072e03311bd60c8a3974376386fdc737dc14e87aef80f2544068245d5a549ab6",
-      "size": 12133344
+      "sha256": "e858ac88aab72a78da299d5928b306b3d4ccf520f5782f3649776ffd820556b7",
+      "size": 12133882
     },
     "mac-zip": {
-      "sha256": "4db3482915ed79149d5fea6ad69dfd0b922e2c95b16f06c23020346b494c4a9f",
-      "size": 11089497
+      "sha256": "84a71e577d88141d5f61f88a2f863027e46c8e7a6b91c6e50be69b9a36445e2e",
+      "size": 11087333
     },
     "win-msi": {
-      "sha256": "b2b54e1a32ae385a29e416b5f38e11f28371dc751ae141de8029483952ffafa4",
-      "size": 3863552
+      "sha256": "ed6868a1dfba42fbf808e456778025f973610b5ae8875e57c062788ce3a6640a",
+      "size": 3861504
     },
     "win": {
-      "sha256": "16793e4d0d8a3efc33875b966d7b153d1dd487f4b030d4a1681ace6564b1e9fa",
+      "sha256": "d8376ad4f8fcb712a0b6cd14117eefa04d86a6a5bff92a067be23a24812ecb9d",
       "size": 8806200
     },
     "win-zip": {
-      "sha256": "e92f5232210dc7382eb16015247d11e8a54c5e91f4397762925fdaf0a0a7f90b",
-      "size": 3578009
+      "sha256": "32bb59f7d6cff2ffb61485a2fe3ca3b2e64c9385965c6fa7566dbbbcd67af928",
+      "size": 3576441
     }
   },
   "force_update": false,
-  "message": "Fixes Windows 11 instant close on launch with isolated WebView2 profile & automatic software-GPU/temp recovery, staged auto-update restart-loop breaker, persistent startup crash logs & native error dialog, automatic cleanup of orphaned duplicate Windows Installed Apps entries, and auto-launch after MSI install."
+  "message": "Switches default Windows download to the standard .exe setup wizard (with Launch Flex Product Manager on Finish), fixes MSI Error 2753, and includes resilient WebView2 profile recovery, startup crash logs, staged update loop protection, and orphaned Windows Apps cleanup."
 }
